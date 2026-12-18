@@ -315,7 +315,7 @@
       font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 0.16em;
-      min-width: 250px;
+      min-width: 160px;
       text-align: center;
     }
 
@@ -432,7 +432,7 @@
       }
     }
 
-    @media (min-width: 768px) {
+    @media (min-width: 1100px) {
       .header__status {
         display: inline-flex;
       }
@@ -773,7 +773,7 @@
        ------------------------------------------------------------ */
     .manifesto {
       position: relative;
-      padding: 140px var(--pad-x);
+      padding: 190px var(--pad-x);
       background: var(--bg-dark);
     }
 
@@ -820,7 +820,7 @@
     }
 
     .trajectory__head {
-      padding: 90px var(--pad-x) 40px;
+      padding: 110px var(--pad-x) 50px;
       display: flex;
       align-items: flex-end;
       justify-content: space-between;
@@ -912,8 +912,8 @@
     }
 
     .h-panel__caption {
-      max-width: 440px;
-      font-size: 15px;
+      max-width: 340px;
+      font-size: 14px;
       line-height: 1.6;
       margin-top: 18px;
     }
@@ -1058,7 +1058,7 @@
        Frentes de trabalho — grelha 2x2 com spotlight
        ------------------------------------------------------------ */
     .frentes {
-      padding: 120px var(--pad-x) 100px;
+      padding: 150px var(--pad-x) 130px;
       background: var(--bg-dark);
     }
 
@@ -1067,7 +1067,7 @@
       align-items: flex-end;
       justify-content: space-between;
       gap: 30px;
-      margin-bottom: 56px;
+      margin-bottom: 72px;
     }
 
     .frentes__grid {
@@ -1261,7 +1261,7 @@
        Sectores — grelha institucional estilo KPMG
        ------------------------------------------------------------ */
     .sectores {
-      margin: 0 var(--pad-x) 120px;
+      margin: 0 var(--pad-x) 150px;
     }
 
     .sectores__head {
@@ -1287,11 +1287,11 @@
       display: flex;
       flex-direction: column;
       gap: 14px;
-      min-height: 170px;
+      min-height: 132px;
       background: #111115;
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 16px;
-      padding: 28px;
+      padding: 26px;
       transition: border-color 0.35s, transform 0.35s;
       overflow: hidden;
     }
@@ -1375,7 +1375,7 @@
     .metodo {
       background: var(--bg-light);
       color: var(--text-on-light);
-      padding: 130px var(--pad-x) 120px;
+      padding: 150px var(--pad-x) 140px;
     }
 
     .metodo__grid {
@@ -1545,7 +1545,7 @@
     .cases {
       background: var(--bg-light);
       color: var(--text-on-light);
-      padding: 0 var(--pad-x) 130px;
+      padding: 0 var(--pad-x) 150px;
     }
 
     .cases__head {
@@ -1722,8 +1722,8 @@
     }
 
     .testemunho {
-      max-width: 980px;
-      margin: 90px auto 0;
+      max-width: 880px;
+      margin: 120px auto 0;
       text-align: center;
     }
 
@@ -1770,7 +1770,7 @@
     .cta {
       background: var(--bg-dark);
       color: var(--text-on-dark);
-      padding: 130px var(--pad-x);
+      padding: 170px var(--pad-x);
       text-align: center;
       position: relative;
       overflow: hidden;
@@ -1829,7 +1829,7 @@
     }
 
     .footer__wordmark {
-      padding: 70px var(--pad-x) 30px;
+      padding: 90px var(--pad-x) 40px;
       font-family: var(--font-display);
       font-weight: 800;
       font-size: clamp(3.6rem, 12.5vw, 13rem);
@@ -1927,7 +1927,7 @@
 
     @media (min-width: 900px) {
       .footer__grid {
-        grid-template-columns: 2fr 1fr 1fr 1.2fr;
+        grid-template-columns: 2fr 1fr 1.2fr;
       }
     }
 
@@ -2120,7 +2120,7 @@
       <span>SN — Consultoria</span>
     </a>
     <div class="header__center">
-      <span class="header__coords" id="headerCoords">Luanda · 8.8383° S · 13.2344° E</span>
+      <span class="header__coords" id="headerCoords">Luanda · --:-- WAT</span>
     </div>
     <div class="header__actions">
       <span class="header__status mono"><i></i> Disponível para novos projetos</span>
@@ -2182,10 +2182,9 @@
           <span class="line"><span><em class="serif">Resultados</em> mensuráveis.</span></span>
         </h1>
         <div class="hero__bar">
-          <p class="hero__sub">Aconselho conselhos de administração e equipas executivas em momentos decisivos — da leitura rigorosa do contexto à execução disciplinada que transforma intenção em resultado auditado.</p>
+          <p class="hero__sub">Consultoria executiva para conselhos que exigem resultados auditados — não relatórios.</p>
           <div class="hero__actions">
             <button class="btn btn--volt" data-magnetic data-drawer-open><span>Agendar conversa</span></button>
-            <a class="btn btn--ghost" href="#cases" data-magnetic><span>Ver casos reais</span></a>
           </div>
           <div class="hero__utils">
             <button class="video-toggle" id="videoToggle" aria-label="Pausar ou reproduzir vídeo de fundo">
@@ -2227,7 +2226,7 @@
             <div class="h-panel__bottom">
               <div>
                 <div class="h-panel__num">12<sup>+ ANOS</sup></div>
-                <p class="h-panel__caption">de experiência executiva em conselhos de administração, comités executivos e funções de direção geral em grupos nacionais e internacionais.</p>
+                <p class="h-panel__caption">de experiência executiva em conselhos de administração e direções gerais.</p>
               </div>
               <svg class="h-panel__art" width="180" height="110" viewBox="0 0 150 86" fill="none" aria-hidden="true">
                 <rect x="0" y="52" width="16" height="34" rx="3" fill="rgba(255,255,255,0.14)"/>
@@ -2245,7 +2244,7 @@
             <div class="h-panel__bottom">
               <div>
                 <div class="h-panel__num">85<sup>+ PROJETOS</sup></div>
-                <p class="h-panel__caption">entregues com escopo e resultado auditados — planos estratégicos, reestruturações operacionais e programas de performance com metas acordadas por escrito.</p>
+                <p class="h-panel__caption">entregues com escopo e resultado auditados por escrito.</p>
               </div>
               <svg class="h-panel__art" width="200" height="120" viewBox="0 0 170 90" fill="none" aria-hidden="true">
                 <path d="M4 82 C 40 78, 58 60, 82 46 S 132 22, 166 6" stroke="#08080A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
@@ -2264,7 +2263,7 @@
             <div class="h-panel__bottom">
               <div>
                 <div class="h-panel__num">40<sup>+ EMPRESAS</sup></div>
-                <p class="h-panel__caption">transformadas em 8 sectores — da banca ao sector público, da energia à tecnologia — com metodologias adaptadas à realidade de cada indústria.</p>
+                <p class="h-panel__caption">transformadas em 8 sectores de indústria.</p>
               </div>
             </div>
           </article>
@@ -2273,7 +2272,7 @@
             <span class="h-panel__tag">/04 Recorrência</span>
             <div>
               <div class="h-panel__num">98<sup>% RETENÇÃO</sup></div>
-              <p class="h-panel__caption">de clientes que regressam para um segundo mandato ou recomendam a parceira de confiança — a prova mais honesta de que o método se sustenta nos resultados.</p>
+              <p class="h-panel__caption">de clientes que regressam para um segundo mandato.</p>
             </div>
             <div>
               <button class="btn btn--ghost on-volt" data-magnetic data-drawer-open><span>Agendar conversa</span></button>
@@ -2291,7 +2290,6 @@
           <p class="section-kicker mono">/ Frentes de trabalho</p>
           <h2 class="section-title">Onde entrego<br /><span class="serif">valor comprovado</span></h2>
         </div>
-        <p class="mono" style="color: var(--muted-on-dark); max-width: 300px; line-height: 1.8;">Passe o cursor sobre cada frente para revelar o escopo detalhado, os entregáveis-chave e o prazo típico de intervenção.</p>
       </div>
       <div class="frentes__grid">
 
@@ -2307,7 +2305,6 @@
           </div>
           <div class="spot-card__back">
             <span class="spot-card__back-tag">Escopo detalhado</span>
-            <p>Definição da tese de crescimento, priorização de mercados e linhas de negócio, e desenho do roteiro de execução com metas trimestrais auditáveis.</p>
             <ul class="spot-card__list">
               <li>Diagnóstico estratégico de 360°</li>
               <li>Plano de crescimento com casos de negócio</li>
@@ -2329,11 +2326,10 @@
           </div>
           <div class="spot-card__back">
             <span class="spot-card__back-tag">Escopo detalhado</span>
-            <p>Modernização do modelo de governança, agendas de conselho com valor real e preparação rigorosa de decisões de investimento, risco e sucessão.</p>
             <ul class="spot-card__list">
               <li>Avaliação e redesign do modelo de governança</li>
               <li>Manual de comités e políticas de delegação</li>
-              <li>Programa de onboarding e avaliação de conselheiros</li>
+              <li>Onboarding e avaliação de conselheiros</li>
             </ul>
             <div class="spot-card__meta"><span>Prazo típico</span><strong>6 — 10 semanas</strong></div>
           </div>
@@ -2351,11 +2347,10 @@
           </div>
           <div class="spot-card__back">
             <span class="spot-card__back-tag">Escopo detalhado</span>
-            <p>Mapeamento de custos e processos de ponta a ponta, desenho do modelo operativo-alvo e condução dos programas de redução de desperdício sem perda de capacidade.</p>
             <ul class="spot-card__list">
               <li>Análise de custos e cadeia de valor</li>
               <li>Modelo operativo-alvo e plano de transição</li>
-              <li>Torre de controlo de execução com metas semanais</li>
+              <li>Torre de controlo com metas semanais</li>
             </ul>
             <div class="spot-card__meta"><span>Prazo típico</span><strong>10 — 16 semanas</strong></div>
           </div>
@@ -2373,11 +2368,10 @@
           </div>
           <div class="spot-card__back">
             <span class="spot-card__back-tag">Escopo detalhado</span>
-            <p>Da ambição tecnológica ao caso de negócio: seleção de plataformas, reengenharia de processos com dados no centro e gestão da mudança que faz a adoção acontecer.</p>
             <ul class="spot-card__list">
               <li>Roteiro digital com priorização por valor</li>
-              <li>Arquitetura de dados e casos de uso analíticos</li>
-              <li>Programa de adoção e capacitação de equipas</li>
+              <li>Arquitetura de dados e casos de uso</li>
+              <li>Programa de adoção e capacitação</li>
             </ul>
             <div class="spot-card__meta"><span>Prazo típico</span><strong>12 — 20 semanas</strong></div>
           </div>
@@ -2403,7 +2397,6 @@
           </div>
           <div class="sector__body">
             <h3 class="sector__name">Banca & Mercado de Capitais</h3>
-            <p class="sector__desc">Rentabilidade, risco e conformidade em mercados regulados.</p>
           </div>
           <span class="sector__arrow">↗</span>
         </div>
@@ -2417,7 +2410,6 @@
           </div>
           <div class="sector__body">
             <h3 class="sector__name">Energia & Recursos Naturais</h3>
-            <p class="sector__desc">Transição energética com disciplina de capital.</p>
           </div>
           <span class="sector__arrow">↗</span>
         </div>
@@ -2431,7 +2423,6 @@
           </div>
           <div class="sector__body">
             <h3 class="sector__name">Infraestruturas & Logística</h3>
-            <p class="sector__desc">Projetos de capital entregues a tempo e custo.</p>
           </div>
           <span class="sector__arrow">↗</span>
         </div>
@@ -2445,7 +2436,6 @@
           </div>
           <div class="sector__body">
             <h3 class="sector__name">Sector Público & Institucional</h3>
-            <p class="sector__desc">Execução de reforma com credibilidade pública.</p>
           </div>
           <span class="sector__arrow">↗</span>
         </div>
@@ -2459,7 +2449,6 @@
           </div>
           <div class="sector__body">
             <h3 class="sector__name">Private Enterprise</h3>
-            <p class="sector__desc">Famílias empresariais e capital de crescimento.</p>
           </div>
           <span class="sector__arrow">↗</span>
         </div>
@@ -2473,7 +2462,6 @@
           </div>
           <div class="sector__body">
             <h3 class="sector__name">Tecnologia & Telecomunicações</h3>
-            <p class="sector__desc">Escala e margem em mercados de rápida mutação.</p>
           </div>
           <span class="sector__arrow">↗</span>
         </div>
@@ -2500,7 +2488,7 @@
               <span class="step-card__idx">01</span>
               <h3 class="step-card__title">Escuta e <em>diagnóstico</em></h3>
             </div>
-            <p>Antes de qualquer recomendação, imersão completa na realidade da organização: conversas com a liderança, leitura dos números, análise do mercado e identificação honesta das restrições que condicionam tudo o resto.</p>
+            <p>Imersão completa na realidade da organização — conversas, números e restrições — antes de qualquer recomendação.</p>
           </article>
 
           <article class="step-card">
@@ -2508,7 +2496,7 @@
               <span class="step-card__idx">02</span>
               <h3 class="step-card__title">Hipóteses e <em>plano</em></h3>
             </div>
-            <p>Construção conjunta das hipóteses de valor, testadas contra dados e contra a realidade operacional. O plano final define prioridades, metas trimestrais, responsáveis e o preço de cada escolha — sem ambiguidade.</p>
+            <p>Hipóteses testadas contra dados e transformadas num plano com prioridades, metas e responsáveis claros.</p>
           </article>
 
           <article class="step-card">
@@ -2516,7 +2504,7 @@
               <span class="step-card__idx">03</span>
               <h3 class="step-card__title">Execução <em>lado a lado</em></h3>
             </div>
-            <p>Não entrego um relatório e desapareço. Trabalho dentro da organização, em cadência semanal com as equipas, removendo bloqueios, afinando a rota e mantendo a liderança focada nas decisões que só ela pode tomar.</p>
+            <p>Trabalho dentro da organização, em cadência semanal, removendo bloqueios e mantendo a liderança focada nas decisões que só ela pode tomar.</p>
           </article>
 
           <article class="step-card">
@@ -2524,7 +2512,7 @@
               <span class="step-card__idx">04</span>
               <h3 class="step-card__title">Resultado e <em>autonomia</em></h3>
             </div>
-            <p>O encerramento mede tudo o que foi acordado no início — e transfere o método para dentro de casa. A organização fica com rotinas, instrumentos e confiança para sustentar o resultado sem dependência externa.</p>
+            <p>Medimos tudo o que foi acordado no início — e transferimos o método para dentro de casa.</p>
           </article>
 
         </div>
@@ -2560,15 +2548,15 @@
           <div class="case-card__cols">
             <div class="case-col">
               <span class="case-col__label">Desafio</span>
-              <p class="dim">Rede com 40 lojas a perder quota para operadores digitais, margens comprimidas e um plano de expansão sem funding garantido.</p>
+              <p class="dim">Rede de 40 lojas a perder quota para operadores digitais.</p>
             </div>
             <div class="case-col">
               <span class="case-col__label">Alavancas</span>
-              <p>Reposicionamento da proposta de valor, redesign do modelo de pricing, canal digital lançado em 5 meses e portfolio review disciplinado das lojas deficitárias.</p>
+              <p>Reposicionamento, pricing e canal digital lançado em 5 meses.</p>
             </div>
             <div class="case-col">
               <span class="case-col__label">Resultado</span>
-              <p class="dim">Receita +32%, EBITDA a triplicar em 14 meses e um plano de expansão financiado com base em métricas auditadas.</p>
+              <p class="dim">EBITDA a triplicar e expansão financiada com métricas auditadas.</p>
             </div>
           </div>
         </article>
@@ -2594,15 +2582,15 @@
           <div class="case-card__cols">
             <div class="case-col">
               <span class="case-col__label">Desafio</span>
-              <p class="dim">Grupo industrial com três unidades produtivas, custos fixos fora de controlo e um conselho dividido sobre onde cortar sem matar capacidade.</p>
+              <p class="dim">Três unidades produtivas com custos fixos fora de controlo.</p>
             </div>
             <div class="case-col">
               <span class="case-col__label">Alavancas</span>
-              <p>Mapeamento de custos de ponta a ponta, consolidação de apoio administrativo, renegociação da cadeia de fornecimento e torre de controlo semanal de execução.</p>
+              <p>Cadeia de valor de ponta a ponta e torre de controlo semanal.</p>
             </div>
             <div class="case-col">
               <span class="case-col__label">Resultado</span>
-              <p class="dim">Custos operacionais −18%, sem perda de capacidade produtiva, com a poupança reinvestida na modernização da linha com maior retorno.</p>
+              <p class="dim">Capacidade intacta e poupança reinvestida na linha de maior retorno.</p>
             </div>
           </div>
         </article>
@@ -2610,7 +2598,7 @@
       </div>
 
       <figure class="testemunho">
-        <blockquote>"Foi a primeira vez que um consultor não nos entregou um relatório — entregou um resultado. A <span class="hl">disciplina do método</span> mudou a forma como este conselho decide."</blockquote>
+        <blockquote>"Não nos entregou um relatório — entregou um <span class="hl">resultado</span>. Mudou a forma como este conselho decide."</blockquote>
         <figcaption>
           <span class="assinatura">Marta Figueiredo</span>
           <span class="cargo">Presidente do Conselho de Administração</span>
@@ -2645,14 +2633,6 @@
           <li><a href="#sobre">Sobre <span class="arrow">→</span></a></li>
           <li><a href="#servicos">Serviços <span class="arrow">→</span></a></li>
           <li><a href="#cases">Cases <span class="arrow">→</span></a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <span class="mono">Social</span>
-        <ul>
-          <li><a href="#" rel="noopener">LinkedIn <span class="arrow">→</span></a></li>
-          <li><a href="#" rel="noopener">Instagram <span class="arrow">→</span></a></li>
-          <li><a href="#" rel="noopener">YouTube <span class="arrow">→</span></a></li>
         </ul>
       </div>
       <div class="footer__col">
@@ -2821,20 +2801,25 @@
     }
 
     /* ----------------------------------------------------------
-       Header — coordenadas dinâmicas
+       Header — relógio de Luanda (WAT)
        ---------------------------------------------------------- */
     var headerCoords = document.getElementById('headerCoords');
-    var coordsFrame = null;
 
-    window.addEventListener('pointermove', function (event) {
-      if (coordsFrame) return;
-      coordsFrame = requestAnimationFrame(function () {
-        var nx = (event.clientX / window.innerWidth).toFixed(3);
-        var ny = (event.clientY / window.innerHeight).toFixed(3);
-        headerCoords.textContent = 'Luanda · X ' + nx + ' · Y ' + ny;
-        coordsFrame = null;
-      });
-    });
+    function updateClock() {
+      try {
+        var t = new Intl.DateTimeFormat('pt-PT', {
+          hour: '2-digit',
+          minute: '2-digit',
+          timeZone: 'Africa/Luanda'
+        }).format(new Date());
+        headerCoords.textContent = 'Luanda · ' + t + ' WAT';
+      } catch (e) {
+        headerCoords.textContent = 'Luanda · WAT (UTC+1)';
+      }
+    }
+
+    updateClock();
+    setInterval(updateClock, 30000);
 
     /* ----------------------------------------------------------
        Menu full-screen com pré-visualização
