@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEU NOME — Consultoria Estratégica | Decisões Melhores, Resultados Mensuráveis</title>
+  <meta name="description" content="Consultoria estratégica executiva para lideranças que exigem diagnóstico preciso, método disciplinado e execução lado a lado." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="is-locked">
+
+  <!-- Cursor customizado -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true" data-cursor-label="VER"></div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <span class="preloader__tag mono">Consultoria Estratégica Executiva</span>
+    <div class="preloader__brand">SEU <em>nome</em></div>
+    <div class="preloader__bar"><span id="preloaderBar"></span></div>
+    <div class="preloader__count"><span id="preloaderCount">000</span><sup>%</sup></div>
+  </div>
+
+  <!-- Cortina de transição entre páginas -->
+  <div class="page-transition" id="pageTransition" aria-hidden="true">
+    <div class="page-transition__logo">SEU <em>nome</em></div>
+    <div class="page-transition__status mono">A carregar...</div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__blend">
+      <a class="header__monogram" href="index.html" data-transition>
+        <span class="mark">SN</span>
+        <span>SN — Consultoria</span>
+      </a>
+      <div class="header__center">
+        <span class="header__coords" id="headerCoords">38.7223° N · 9.1393° W</span>
+      </div>
+      <div class="header__actions">
+        <button class="btn btn--volt" data-magnetic data-drawer-open>
+          <span>Agendar</span>
+        </button>
+        <button class="menu-trigger" id="menuTrigger" data-magnetic aria-expanded="false" aria-controls="menu">
+          <span class="menu-trigger__label" id="menuTriggerLabel">Menu +</span>
+        </button>
+      </div>
+    </div>
+    <div class="header__status mono" id="headerStatus">
+      <i></i> Disponível para novos projetos
+    </div>
+  </header>
+
+  <!-- Menu full-screen -->
+  <nav class="menu" id="menu" aria-hidden="true">
+    <div class="menu__nav">
+      <a class="menu__link" href="index.html" data-transition data-preview="img/foto.jpg" data-tint="tint-volt">
+        <span class="idx">01</span><span class="txt">Início</span><span class="arrow">→</span>
+      </a>
+      <a class="menu__link" href="sobre.html" data-transition data-preview="img/foto.jpg" data-tint="tint-warm">
+        <span class="idx">02</span><span class="txt">Sobre</span><span class="arrow">→</span>
+      </a>
+      <a class="menu__link" href="servicos.html" data-transition data-preview="img/foto.jpg" data-tint="tint-cool">
+        <span class="idx">03</span><span class="txt">Serviços</span><span class="arrow">→</span>
+      </a>
+      <a class="menu__link" href="cases.html" data-transition data-preview="img/foto.jpg" data-tint="tint-emerald">
+        <span class="idx">04</span><span class="txt">Cases</span><span class="arrow">→</span>
+      </a>
+      <a class="menu__link" href="#contacto" data-preview="img/foto.jpg" data-tint="tint-volt">
+        <span class="idx">05</span><span class="txt">Contacto</span><span class="arrow">→</span>
+      </a>
+    </div>
+    <div class="menu__preview" aria-hidden="true">
+      <div class="menu__frame">
+        <img src="img/foto.jpg" alt="" class="tint-volt is-active" data-frame-img />
+        <span class="frame-tag mono" id="frameTag">Início — Vista geral</span>
+      </div>
+    </div>
+    <div class="menu__foot mono">
+      <span>Lisboa · 38.7223° N, 9.1393° W</span>
+      <span>GMT +0 — Disponível mundialmente</span>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Secção 02 — Hero -->
+    <section class="hero" id="inicio">
+      <div class="hero__video-wrap">
+        <video id="heroVideo" autoplay muted loop playsinline poster="img/foto.jpg" src="video/hero.mp4"></video>
+      </div>
+      <div class="hero__scrim"></div>
+      <div class="hero__content">
+        <p class="hero__label mono" data-reveal>Estratégia · Governança · Performance</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Decisões melhores.</span></span>
+          <span class="line"><span><em class="serif">Resultados</em> mensuráveis.</span></span>
+        </h1>
+        <div class="hero__bar">
+          <p class="hero__sub" data-reveal>Aconselho conselhos de administração e equipas executivas em momentos decisivos — da leitura rigorosa do contexto à execução disciplinada que transforma intenção em resultado auditado.</p>
+          <div class="hero__actions" data-reveal>
+            <button class="btn btn--volt" data-magnetic data-drawer-open><span>Agendar conversa</span></button>
+            <a class="btn btn--ghost" href="cases.html" data-transition data-magnetic><span>Ver casos reais</span></a>
+          </div>
+          <div class="hero__utils" data-reveal>
+            <button class="video-toggle" id="videoToggle" aria-label="Pausar ou reproduzir vídeo de fundo">
+              <span class="ico ico-pause">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="2.5" y="1.5" width="3" height="11" rx="1" fill="#C8F560"/><rect x="8.5" y="1.5" width="3" height="11" rx="1" fill="#C8F560"/></svg>
+              </span>
+              <span class="ico ico-play">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3.5 1.8v10.4L12 7 3.5 1.8z" fill="#C8F560"/></svg>
+              </span>
+            </button>
+            <span class="scroll-hint">Scroll to explore <span class="arrow">↓</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secção 03 — Manifesto -->
+    <section class="manifesto" id="manifesto">
+      <div class="manifesto__inner">
+        <p class="manifesto__kicker mono" data-reveal>/ Manifesto</p>
+        <p class="manifesto__text" id="manifestoText">Sair do improviso exige mais do que boas intenções. Exige diagnóstico preciso, método disciplinado e execução lado a lado.</p>
+      </div>
+    </section>
+
+    <!-- Secção 04 — Trajetória horizontal -->
+    <section class="trajectory" id="trajetoria">
+      <div class="trajectory__head">
+        <div data-reveal>
+          <p class="section-kicker mono">/ Trajetória em números</p>
+          <h2 class="section-title">Uma década e meia<br />de <span class="serif">decisões difíceis</span></h2>
+        </div>
+        <span class="trajectory__hint mono" data-reveal>Scroll → a pista desliza</span>
+      </div>
+      <div class="h-scroll">
+        <div class="h-track" id="hTrack">
+
+          <article class="h-panel panel--dark">
+            <span class="h-panel__tag">/01 Trajetória</span>
+            <div>
+              <div class="h-panel__num">12<sup>+ ANOS</sup></div>
+              <p class="h-panel__caption">de experiência executiva em conselhos de administração, comités executivos e funções de direção geral em grupos nacionais e internacionais.</p>
+            </div>
+            <svg class="h-panel__art" width="150" height="86" viewBox="0 0 150 86" fill="none" aria-hidden="true">
+              <rect x="0" y="52" width="16" height="34" rx="3" fill="rgba(255,255,255,0.14)"/>
+              <rect x="24" y="40" width="16" height="46" rx="3" fill="rgba(255,255,255,0.22)"/>
+              <rect x="48" y="30" width="16" height="56" rx="3" fill="rgba(255,255,255,0.32)"/>
+              <rect x="72" y="20" width="16" height="66" rx="3" fill="rgba(255,255,255,0.5)"/>
+              <rect x="96" y="10" width="16" height="76" rx="3" fill="rgba(255,255,255,0.7)"/>
+              <rect x="120" y="0" width="16" height="86" rx="3" fill="#C8F560"/>
+            </svg>
+          </article>
+
+          <article class="h-panel panel--volt">
+            <span class="h-panel__tag">/02 Entregas</span>
+            <div>
+              <div class="h-panel__num">85<sup>+ PROJETOS</sup></div>
+              <p class="h-panel__caption">entregues com escopo e resultado auditados — planos estratégicos, reestruturações operacionais e programas de performance com metas acordadas por escrito.</p>
+            </div>
+            <svg class="h-panel__art" width="170" height="90" viewBox="0 0 170 90" fill="none" aria-hidden="true">
+              <path d="M4 82 C 40 78, 58 60, 82 46 S 132 22, 166 6" stroke="#08080A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <path d="M4 82 C 40 78, 58 60, 82 46 S 132 22, 166 6 L 166 90 L 4 90 Z" fill="rgba(8,8,10,0.08)"/>
+              <circle cx="82" cy="46" r="5" fill="#08080A"/>
+              <path d="M152 4 L 166 6 L 164 20" stroke="#08080A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </article>
+
+          <article class="h-panel panel--photo">
+            <div class="h-panel__bg"><img src="img/foto.jpg" alt="Retrato editorial" /></div>
+            <span class="h-panel__tag">/03 Alcance</span>
+            <div>
+              <div class="h-panel__num">40<sup>+ EMPRESAS</sup></div>
+              <p class="h-panel__caption">transformadas em 8 sectores — da banca ao sector público, da energia à tecnologia — com metodologias adaptadas à realidade de cada indústria.</p>
+            </div>
+          </article>
+
+          <article class="h-panel panel--emerald">
+            <span class="h-panel__tag">/04 Recorrência</span>
+            <div>
+              <div class="h-panel__num">98<sup>% RETENÇÃO</sup></div>
+              <p class="h-panel__caption">de clientes que regressam para um segundo mandato ou recomendam a parceira de confiança — a prova mais honesta de que o método se sustenta nos resultados.</p>
+            </div>
+            <div class="h-panel__art" style="position: static;">
+              <button class="btn btn--ghost on-volt" data-magnetic data-drawer-open><span>Agendar conversa</span></button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Secção 05A — Frentes de trabalho -->
+    <section class="frentes" id="frentes">
+      <div class="frentes__head">
+        <div data-reveal>
+          <p class="section-kicker mono">/ Frentes de trabalho</p>
+          <h2 class="section-title">Onde entrego<br /><span class="serif">valor comprovado</span></h2>
+        </div>
+        <p class="mono" style="color: var(--muted-on-dark); max-width: 300px; line-height: 1.8;" data-reveal>Passe o cursor sobre cada frente para revelar o escopo detalhado, os entregáveis-chave e o prazo típico de intervenção.</p>
+      </div>
+      <div class="frentes__grid">
+
+        <article class="spot-card" data-spotlight data-reveal>
+          <div class="spot-card__front">
+            <div class="spot-card__top">
+              <span class="spot-card__idx">/01</span>
+              <span class="spot-card__icon">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M11 3v16M3 11h16" stroke="currentColor" stroke-width="1.4"/><circle cx="11" cy="11" r="2.6" fill="currentColor"/></svg>
+              </span>
+            </div>
+            <h3 class="spot-card__title">Estratégia &<br />Crescimento</h3>
+          </div>
+          <div class="spot-card__back">
+            <span class="spot-card__back-tag">Escopo detalhado</span>
+            <p>Definição da tese de crescimento, priorização de mercados e linhas de negócio, e desenho do roteiro de execução com metas trimestrais auditáveis.</p>
+            <ul class="spot-card__list">
+              <li>Diagnóstico estratégico de 360°</li>
+              <li>Plano de crescimento com casos de negócio</li>
+              <li>Dashboard executivo de acompanhamento</li>
+            </ul>
+            <div class="spot-card__meta"><span>Prazo típico</span><strong>8 — 14 semanas</strong></div>
+          </div>
+        </article>
+
+        <article class="spot-card" data-spotlight data-reveal>
+          <div class="spot-card__front">
+            <div class="spot-card__top">
+              <span class="spot-card__idx">/02</span>
+              <span class="spot-card__icon">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 8l8-5 8 5M4.5 8v7m13-7v7M2 18h18M7 15v-4m4 4v-4m4 4v-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3 class="spot-card__title">Governança &<br />Conselhos</h3>
+          </div>
+          <div class="spot-card__back">
+            <span class="spot-card__back-tag">Escopo detalhado</span>
+            <p>Modernização do modelo de governança, agendas de conselho com valor real e preparação rigorosa de decisões de investimento, risco e sucessão.</p>
+            <ul class="spot-card__list">
+              <li>Avaliação e redesign do modelo de governança</li>
+              <li>Manual de comités e políticas de delegação</li>
+              <li>Programa de onboarding e avaliação de conselheiros</li>
+            </ul>
+            <div class="spot-card__meta"><span>Prazo típico</span><strong>6 — 10 semanas</strong></div>
+          </div>
+        </article>
+
+        <article class="spot-card" data-spotlight data-reveal>
+          <div class="spot-card__front">
+            <div class="spot-card__top">
+              <span class="spot-card__idx">/03</span>
+              <span class="spot-card__icon">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 2v4m0 10v4M2 11h4m10 0h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="11" cy="11" r="4.5" stroke="currentColor" stroke-width="1.4"/><circle cx="11" cy="11" r="1.6" fill="currentColor"/></svg>
+              </span>
+            </div>
+            <h3 class="spot-card__title">Eficiência<br />Operacional</h3>
+          </div>
+          <div class="spot-card__back">
+            <span class="spot-card__back-tag">Escopo detalhado</span>
+            <p>Mapeamento de custos e processos de ponta a ponta, desenho do modelo operativo-alvo e condução dos programas de redução de desperdício sem perda de capacidade.</p>
+            <ul class="spot-card__list">
+              <li>Análise de custos e cadeia de valor</li>
+              <li>Modelo operativo-alvo e plano de transição</li>
+              <li>Torre de controlo de execução com metas semanais</li>
+            </ul>
+            <div class="spot-card__meta"><span>Prazo típico</span><strong>10 — 16 semanas</strong></div>
+          </div>
+        </article>
+
+        <article class="spot-card" data-spotlight data-reveal>
+          <div class="spot-card__front">
+            <div class="spot-card__top">
+              <span class="spot-card__idx">/04</span>
+              <span class="spot-card__icon">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="3" y="3" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.4"/><rect x="12" y="3" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.4"/><rect x="3" y="12" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M15.5 12.5v6M12.5 15.5h6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </span>
+            </div>
+            <h3 class="spot-card__title">Transformação<br />Digital & Dados</h3>
+          </div>
+          <div class="spot-card__back">
+            <span class="spot-card__back-tag">Escopo detalhado</span>
+            <p>Da ambição tecnológica ao caso de negócio: seleção de plataformas, reengenharia de processos com dados no centro e gestão da mudança que faz a adoção acontecer.</p>
+            <ul class="spot-card__list">
+              <li>Roteiro digital com priorização por valor</li>
+              <li>Arquitetura de dados e casos de uso analíticos</li>
+              <li>Programa de adoção e capacitação de equipas</li>
+            </ul>
+            <div class="spot-card__meta"><span>Prazo típico</span><strong>12 — 20 semanas</strong></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Secção 05B — Sectores -->
+    <section class="sectores" id="sectores" data-reveal>
+      <div class="sectores__head">
+        <span class="mono">Sectores de especialização</span>
+        <span class="mono">8 indústrias · 40+ transformações</span>
+      </div>
+      <div class="sectores__grid">
+
+        <a class="sector" href="servicos.html" data-transition>
+          <div class="sector__top-row">
+            <span class="sector__idx">01</span>
+            <span class="sector__icon">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 15.5h14M3.5 15.5V6l5-3.5v13m6 0V9.5l-5-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="sector__body">
+            <h3 class="sector__name">Banca & Mercado de Capitais</h3>
+            <p class="sector__desc">Rentabilidade, risco e conformidade em mercados regulados.</p>
+          </div>
+          <span class="sector__arrow">↗</span>
+        </a>
+
+        <a class="sector" href="servicos.html" data-transition>
+          <div class="sector__top-row">
+            <span class="sector__idx">02</span>
+            <span class="sector__icon">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 1.5v5M9 11.5v5M1.5 9h5m5 0h5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="9" cy="9" r="2.4" stroke="currentColor" stroke-width="1.3"/></svg>
+            </span>
+          </div>
+          <div class="sector__body">
+            <h3 class="sector__name">Energia & Recursos Naturais</h3>
+            <p class="sector__desc">Transição energética com disciplina de capital.</p>
+          </div>
+          <span class="sector__arrow">↗</span>
+        </a>
+
+        <a class="sector" href="servicos.html" data-transition>
+          <div class="sector__top-row">
+            <span class="sector__idx">03</span>
+            <span class="sector__icon">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="1.5" y="1.5" width="15" height="15" rx="2" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 6.5h15M6.5 6.5v10" stroke="currentColor" stroke-width="1.3"/></svg>
+            </span>
+          </div>
+          <div class="sector__body">
+            <h3 class="sector__name">Infraestruturas & Logística</h3>
+            <p class="sector__desc">Projetos de capital entregues a tempo e custo.</p>
+          </div>
+          <span class="sector__arrow">↗</span>
+        </a>
+
+        <a class="sector" href="servicos.html" data-transition>
+          <div class="sector__top-row">
+            <span class="sector__idx">04</span>
+            <span class="sector__icon">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 1.8l1.9 4.4 4.8.4-3.6 3.2 1.1 4.7L9 12l-4.2 2.5 1.1-4.7L2.3 6.6l4.8-.4L9 1.8z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="sector__body">
+            <h3 class="sector__name">Sector Público & Institucional</h3>
+            <p class="sector__desc">Execução de reforma com credibilidade pública.</p>
+          </div>
+          <span class="sector__arrow">↗</span>
+        </a>
+
+        <a class="sector" href="servicos.html" data-transition>
+          <div class="sector__top-row">
+            <span class="sector__idx">05</span>
+            <span class="sector__icon">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="6" cy="5.5" r="2.5" stroke="currentColor" stroke-width="1.3"/><circle cx="12.5" cy="7" r="1.8" stroke="currentColor" stroke-width="1.3"/><path d="M1.8 15c.5-2.8 2.2-4.3 4.2-4.3s3.7 1.5 4.2 4.3m1-4c1.7.2 2.9 1.4 3.3 3.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="sector__body">
+            <h3 class="sector__name">Private Enterprise</h3>
+            <p class="sector__desc">Famílias empresariais e capital de crescimento.</p>
+          </div>
+          <span class="sector__arrow">↗</span>
+        </a>
+
+        <a class="sector" href="servicos.html" data-transition>
+          <div class="sector__top-row">
+            <span class="sector__idx">06</span>
+            <span class="sector__icon">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M6 4.5L2.5 9 6 13.5M12 4.5L15.5 9 12 13.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="sector__body">
+            <h3 class="sector__name">Tecnologia & Telecomunicações</h3>
+            <p class="sector__desc">Escala e margem em mercados de rápida mutação.</p>
+          </div>
+          <span class="sector__arrow">↗</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Secção 06 — Método (sticky split, fundo linho) -->
+    <section class="metodo" id="metodo">
+      <div class="metodo__grid">
+        <div class="metodo__left">
+          <p class="section-kicker mono" data-reveal>/ O método</p>
+          <h2 class="section-title" data-reveal>Do primeiro contato<br />ao <span class="serif">resultado</span></h2>
+          <div class="metodo__frame" data-reveal>
+            <img src="img/foto.jpg" alt="Sessão executiva de trabalho" />
+            <div class="metodo__seal"><i></i> Presença contínua · Sem delegar a pensar</div>
+          </div>
+        </div>
+        <div class="steps" id="steps">
+          <div class="steps__rail"><span class="steps__fill" id="stepsFill"></span></div>
+
+          <article class="step-card" data-reveal>
+            <div class="step-card__head">
+              <span class="step-card__idx">01</span>
+              <h3 class="step-card__title">Escuta e <em>diagnóstico</em></h3>
+            </div>
+            <p>Antes de qualquer recomendação, imersão completa na realidade da organização: conversas com a liderança, leitura dos números, análise do mercado e identificação honesta das restrições que condicionam tudo o resto.</p>
+          </article>
+
+          <article class="step-card" data-reveal>
+            <div class="step-card__head">
+              <span class="step-card__idx">02</span>
+              <h3 class="step-card__title">Hipóteses e <em>plano</em></h3>
+            </div>
+            <p>Construção conjunta das hipóteses de valor, testadas contra dados e contra a realidade operacional. O plano final define prioridades, metas trimestrais, responsáveis e o preço de cada escolha — sem ambiguidade.</p>
+          </article>
+
+          <article class="step-card" data-reveal>
+            <div class="step-card__head">
+              <span class="step-card__idx">03</span>
+              <h3 class="step-card__title">Execução <em>lado a lado</em></h3>
+            </div>
+            <p>Não entrego um relatório e desapareço. Trabalho dentro da organização, em cadência semanal com as equipas, removendo bloqueios, afinando a rota e mantendo a liderança focada nas decisões que só ela pode tomar.</p>
+          </article>
+
+          <article class="step-card" data-reveal>
+            <div class="step-card__head">
+              <span class="step-card__idx">04</span>
+              <h3 class="step-card__title">Resultado e <em>autonomia</em></h3>
+            </div>
+            <p>O encerramento mede tudo o que foi acordado no início — e transfere o método para dentro de casa. A organização fica com rotinas, instrumentos e confiança para sustentar o resultado sem dependência externa.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Secção 06B — Cases -->
+    <section class="cases" id="cases">
+      <div class="cases__head" data-reveal>
+        <p class="section-kicker mono">/ Resultados em campo</p>
+        <h2 class="section-title">Casos que resistem<br /><span class="serif">ao escrutínio</span></h2>
+      </div>
+      <div class="cases__grid">
+
+        <article class="case-card" data-reveal>
+          <div class="case-card__top">
+            <span class="case-card__sector">Retail & Distribuição · 14 meses</span>
+            <span class="case-card__seal"><i></i> Impacto auditado</span>
+          </div>
+          <div>
+            <div class="case-card__impact">+32%<span>Receita em 14 meses</span></div>
+          </div>
+          <div class="case-card__chart" aria-hidden="true">
+            <svg viewBox="0 0 320 110" fill="none">
+              <line class="chart-grid" x1="0" y1="28" x2="320" y2="28"/>
+              <line class="chart-grid" x1="0" y1="58" x2="320" y2="58"/>
+              <line class="chart-grid" x1="0" y1="88" x2="320" y2="88"/>
+              <path class="chart-area" d="M8 92 L52 88 L96 82 L140 74 L184 58 L228 44 L272 30 L312 18 L312 110 L8 110 Z"/>
+              <path class="chart-line" d="M8 92 L52 88 L96 82 L140 74 L184 58 L228 44 L272 30 L312 18"/>
+              <circle class="chart-dot" cx="312" cy="18" r="4"/>
+            </svg>
+          </div>
+          <div class="case-card__cols">
+            <div class="case-col">
+              <span class="case-col__label">Desafio</span>
+              <p class="dim">Rede com 40 lojas a perder quota para operadores digitais, margens comprimidas e um plano de expansão sem funding garantido.</p>
+            </div>
+            <div class="case-col">
+              <span class="case-col__label">Alavancas</span>
+              <p>Reposicionamento da proposta de valor, redesign do modelo de pricing, canal digital lançado em 5 meses e disciplined portfolio review das lojas deficitárias.</p>
+            </div>
+            <div class="case-col">
+              <span class="case-col__label">Resultado</span>
+              <p class="dim">Receita +32%, EBITDA a triplicar em 14 meses e um plano de expansão financiado com base em métricas auditadas.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-reveal>
+          <div class="case-card__top">
+            <span class="case-card__sector">Indústria & Manufacturing · 11 meses</span>
+            <span class="case-card__seal"><i></i> Impacto auditado</span>
+          </div>
+          <div>
+            <div class="case-card__impact">−18%<span>Custos operacionais</span></div>
+          </div>
+          <div class="case-card__chart" aria-hidden="true">
+            <svg viewBox="0 0 320 110" fill="none">
+              <line class="chart-grid" x1="0" y1="28" x2="320" y2="28"/>
+              <line class="chart-grid" x1="0" y1="58" x2="320" y2="58"/>
+              <line class="chart-grid" x1="0" y1="88" x2="320" y2="88"/>
+              <path class="chart-area" d="M8 20 L52 24 L96 30 L140 40 L184 52 L228 66 L272 76 L312 86 L312 110 L8 110 Z"/>
+              <path class="chart-line" d="M8 20 L52 24 L96 30 L140 40 L184 52 L228 66 L272 76 L312 86"/>
+              <circle class="chart-dot" cx="312" cy="86" r="4"/>
+            </svg>
+          </div>
+          <div class="case-card__cols">
+            <div class="case-col">
+              <span class="case-col__label">Desafio</span>
+              <p class="dim">Grupo industrial com três unidades produtivas, custos fixos fora de controlo e um conselho dividido sobre onde cortar sem matar capacidade.</p>
+            </div>
+            <div class="case-col">
+              <span class="case-col__label">Alavancas</span>
+              <p>Mapeamento de custos de ponta a ponta, consolidação de apoio administrativo, renegociação da cadeia de fornecimento e torre de controlo semanal de execução.</p>
+            </div>
+            <div class="case-col">
+              <span class="case-col__label">Resultado</span>
+              <p class="dim">Custos operacionais −18%, sem perda de capacidade produtiva, com a poupança reinvestida na modernização da linha com maior retorno.</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <figure class="testemunho" data-reveal>
+        <blockquote>"Foi a primeira vez que um consultor não nos entregou um relatório — entregou um resultado. A <span class="hl">disciplina do método</span> mudou a forma como este conselho decide."</blockquote>
+        <figcaption>
+          <span class="assinatura">Marta Figueiredo</span>
+          <span class="cargo">Presidente do Conselho de Administração</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- CTA final -->
+    <section class="cta" id="contacto">
+      <span class="mono" data-reveal>Próximo passo</span>
+      <h2 class="cta__title" data-reveal>Vamos falar do<br /><span class="serif">seu próximo resultado</span></h2>
+      <div class="cta__actions" data-reveal>
+        <button class="btn btn--volt" data-magnetic data-drawer-open><span>Agendar conversa</span></button>
+        <a class="btn btn--ghost" href="mailto:ola@seunome.pt" data-magnetic><span>ola@seunome.pt</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé monumental -->
+  <footer class="footer">
+    <div class="footer__wordmark" aria-hidden="true">SEU <em>nome</em></div>
+    <div class="footer__grid">
+      <div class="footer__col">
+        <span class="mono">Consultoria Estratégica</span>
+        <p class="footer__note">Diagnóstico preciso, método disciplinado e execução lado a lado para lideranças que decidem com consequência.</p>
+      </div>
+      <div class="footer__col">
+        <span class="mono">Navegação</span>
+        <ul>
+          <li><a href="index.html" data-transition>Início <span class="arrow">→</span></a></li>
+          <li><a href="sobre.html" data-transition>Sobre <span class="arrow">→</span></a></li>
+          <li><a href="servicos.html" data-transition>Serviços <span class="arrow">→</span></a></li>
+          <li><a href="cases.html" data-transition>Cases <span class="arrow">→</span></a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <span class="mono">Social</span>
+        <ul>
+          <li><a href="#" rel="noopener">LinkedIn <span class="arrow">→</span></a></li>
+          <li><a href="#" rel="noopener">Instagram <span class="arrow">→</span></a></li>
+          <li><a href="#" rel="noopener">YouTube <span class="arrow">→</span></a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <span class="mono">Contacto direto</span>
+        <ul>
+          <li><a href="mailto:ola@seunome.pt">ola@seunome.pt <span class="arrow">→</span></a></li>
+          <li><a href="tel:+351900000000">+351 900 000 000 <span class="arrow">→</span></a></li>
+          <li><a href="#contacto">Agendar conversa <span class="arrow">→</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <span class="coords">© <span id="year">2025</span> Seu Nome — Consultoria Estratégica</span>
+      <span class="coords">Lisboa · 38.7223° N, 9.1393° W</span>
+      <span class="coords">Feito com método</span>
+    </div>
+  </footer>
+
+  <!-- Quick drawer de contacto -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Contacto rápido">
+    <div class="drawer__head">
+      <span class="mono">Resposta em 24h úteis</span>
+      <button class="drawer__close" id="drawerClose" aria-label="Fechar painel de contacto">×</button>
+    </div>
+    <h2 class="drawer__title">Falemos do<br /><span class="serif">seu momento</span></h2>
+    <p class="drawer__sub">Escolha o canal mais direto. Toda a primeira conversa é confidencial e sem custo — a decisão de trabalhar juntos é sua, com toda a informação na mesa.</p>
+    <ul class="drawer__list">
+      <li>
+        <a href="mailto:ola@seunome.pt">
+          <span><span class="label">Email</span><span class="value">ola@seunome.pt</span></span>
+          <span class="arrow">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="tel:+351900000000">
+          <span><span class="label">Telefone</span><span class="value">+351 900 000 000</span></span>
+          <span class="arrow">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener">
+          <span><span class="label">LinkedIn</span><span class="value">Mensagem direta</span></span>
+          <span class="arrow">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="servicos.html" data-transition>
+          <span><span class="label">Antes de falar</span><span class="value">Ver frentes de trabalho</span></span>
+          <span class="arrow">→</span>
+        </a>
+      </li>
+    </ul>
+    <div class="drawer__foot mono"><i></i> Disponível para novos projetos</div>
+  </aside>
+
+  <!-- Librarias -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <script>
+    'use strict';
+
+    gsap.registerPlugin(ScrollTrigger);
+
+    const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* ----------------------------------------------------------
+       Lenis — scroll suave sincronizado com ScrollTrigger
+       ---------------------------------------------------------- */
+    const lenis = new Lenis({
+      lerp: 0.1,
+      smoothWheel: true,
+      wheelMultiplier: 1,
+      touchMultiplier: 1.4
+    });
+
+    lenis.on('scroll', ScrollTrigger.update);
+
+    gsap.ticker.add((time) => {
+      lenis.raf(time * 1000);
+    });
+
+    gsap.ticker.lagSmoothing(0);
+
+    /* ----------------------------------------------------------
+       Preloader — contador 000→100, cortina para cima
+       ---------------------------------------------------------- */
+    const preloader = document.getElementById('preloader');
+    const preloaderCount = document.getElementById('preloaderCount');
+    const preloaderBar = document.getElementById('preloaderBar');
+    const SEEN_KEY = 'sn-preloader-seen';
+    const hasSeen = sessionStorage.getItem(SEEN_KEY) === '1';
+
+    function releaseScroll() {
+      document.body.classList.remove('is-locked');
+      lenis.start();
+    }
+
+    function runPreloader() {
+      const counter = { value: 0 };
+      const tl = gsap.timeline({
+        onComplete: () => {
+          preloader.classList.add('is-done');
+          releaseScroll();
+          heroIntro();
+          sessionStorage.setItem(SEEN_KEY, '1');
+        }
+      });
+
+      tl.to(counter, {
+        value: 100,
+        duration: 1.2,
+        ease: 'power2.inOut',
+        onUpdate: () => {
+          const v = Math.round(counter.value);
+          preloaderCount.textContent = String(v).padStart(3, '0');
+          preloaderBar.style.transform = 'scaleX(' + (v / 100) + ')';
+        }
+      });
+    }
+
+    if (hasSeen || REDUCED) {
+      preloader.classList.add('is-done');
+      releaseScroll();
+      heroIntro();
+    } else {
+      runPreloader();
+    }
+
+    /* ----------------------------------------------------------
+       Entrada do hero
+       ---------------------------------------------------------- */
+    function heroIntro() {
+      gsap.to('.hero__title .line > span', {
+        y: 0,
+        duration: 1.1,
+        stagger: 0.12,
+        ease: 'power4.out',
+        delay: hasSeen || REDUCED ? 0 : 0.25
+      });
+    }
+
+    /* ----------------------------------------------------------
+       Cortina de transição entre páginas
+       ---------------------------------------------------------- */
+    const pageTransition = document.getElementById('pageTransition');
+
+    function navigateWithCurtain(url) {
+      pageTransition.classList.add('is-active');
+      setTimeout(() => {
+        window.location.href = url;
+      }, 550);
+    }
+
+    document.querySelectorAll('a[data-transition]').forEach((link) => {
+      link.addEventListener('click', (event) => {
+        const href = link.getAttribute('href');
+        if (!href || href.startsWith('http') || href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('tel:')) {
+          return;
+        }
+        event.preventDefault();
+        if (menu.classList.contains('is-open')) {
+          closeMenu();
+          setTimeout(() => navigateWithCurtain(href), 350);
+        } else {
+          navigateWithCurtain(href);
+        }
+      });
+    });
+
+    window.addEventListener('pageshow', (event) => {
+      if (event.persisted) {
+        pageTransition.classList.remove('is-active');
+      }
+    });
+
+    /* ----------------------------------------------------------
+       Header — estado sólido + coordenadas dinâmicas
+       ---------------------------------------------------------- */
+    const header = document.getElementById('header');
+    const headerCoords = document.getElementById('headerCoords');
+
+    ScrollTrigger.create({
+      start: 60,
+      onUpdate: (self) => {
+        header.classList.toggle('header-solid', self.scroll() > 60);
+      },
+      onEnter: () => header.classList.add('header-solid'),
+      onLeaveBack: () => header.classList.remove('header-solid')
+    });
+
+    let coordsFrame = null;
+    window.addEventListener('pointermove', (event) => {
+      if (coordsFrame) return;
+      coordsFrame = requestAnimationFrame(() => {
+        const nx = (event.clientX / window.innerWidth).toFixed(3);
+        const ny = (event.clientY / window.innerHeight).toFixed(3);
+        headerCoords.textContent = 'X ' + nx + ' · Y ' + ny;
+        coordsFrame = null;
+      });
+    });
+
+    /* ----------------------------------------------------------
+       Menu full-screen com pré-visualização
+       ---------------------------------------------------------- */
+    const menu = document.getElementById('menu');
+    const menuTrigger = document.getElementById('menuTrigger');
+    const menuTriggerLabel = document.getElementById('menuTriggerLabel');
+    const frameImg = document.querySelector('[data-frame-img]');
+    const frameTag = document.getElementById('frameTag');
+    const previewTags = {
+      'index.html': 'Início — Vista geral',
+      'sobre.html': 'Sobre — Perfil',
+      'servicos.html': 'Serviços — Frentes',
+      'cases.html': 'Cases — Resultados'
+    };
+    let menuOpen = false;
+
+    function openMenu() {
+      menuOpen = true;
+      menu.classList.add('is-open');
+      menu.setAttribute('aria-hidden', 'false');
+      menuTrigger.setAttribute('aria-expanded', 'true');
+      menuTriggerLabel.textContent = 'Fechar ×';
+      lenis.stop();
+    }
+
+    function closeMenu() {
+      menuOpen = false;
+      menu.classList.remove('is-open');
+      menu.setAttribute('aria-hidden', 'true');
+      menuTrigger.setAttribute('aria-expanded', 'false');
+      menuTriggerLabel.textContent = 'Menu +';
+      if (!document.body.classList.contains('is-locked')) {
+        lenis.start();
+      }
+    }
+
+    menuTrigger.addEventListener('click', () => {
+      menuOpen ? closeMenu() : openMenu();
+    });
+
+    document.querySelectorAll('.menu__link').forEach((link) => {
+      link.addEventListener('mouseenter', () => {
+        const tint = link.dataset.tint;
+        const href = link.getAttribute('href');
+        frameImg.className = tint;
+        requestAnimationFrame(() => {
+          frameImg.classList.add('is-active');
+        });
+        frameTag.textContent = previewTags[href] || 'Consultoria Estratégica';
+      });
+    });
+
+    window.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape') return;
+      if (menuOpen) closeMenu();
+      if (drawer.classList.contains('is-open')) closeDrawer();
+    });
+
+    /* ----------------------------------------------------------
+       Cursor customizado + elementos interativos
+       ---------------------------------------------------------- */
+    const cursorDot = document.querySelector('.cursor-dot');
+    const cursorRing = document.querySelector('.cursor-ring');
+
+    if (!REDUCED && window.matchMedia('(hover: hover)').matches) {
+      const dotX = gsap.quickTo(cursorDot, 'x', { duration: 0.12, ease: 'power3' });
+      const dotY = gsap.quickTo(cursorDot, 'y', { duration: 0.12, ease: 'power3' });
+      const ringX = gsap.quickTo(cursorRing, 'x', { duration: 0.45, ease: 'power3' });
+      const ringY = gsap.quickTo(cursorRing, 'y', { duration: 0.45, ease: 'power3' });
+
+      window.addEventListener('pointermove', (event) => {
+        dotX(event.clientX);
+        dotY(event.clientY);
+        ringX(event.clientX);
+        ringY(event.clientY);
+      });
+
+      document.querySelectorAll('a, button, .spot-card, .sector, .h-panel').forEach((el) => {
+        el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
+        el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
+      });
+
+      const heroEl = document.querySelector('.hero');
+      const cursorRingLabel = document.querySelector('.cursor-ring');
+      heroEl.addEventListener('mouseenter', () => {
+        cursorRingLabel.dataset.cursorLabel = 'PLAY';
+        document.body.classList.add('cursor-media');
+      });
+      heroEl.addEventListener('mouseleave', () => {
+        document.body.classList.remove('cursor-media');
+      });
+    }
+
+    /* ----------------------------------------------------------
+       Botões magnéticos
+       ---------------------------------------------------------- */
+    if (!REDUCED && window.matchMedia('(hover: hover)').matches) {
+      document.querySelectorAll('[data-magnetic]').forEach((el) => {
+        const strength = 0.32;
+        el.addEventListener('mousemove', (event) => {
+          const rect = el.getBoundingClientRect();
+          const relX = event.clientX - (rect.left + rect.width / 2);
+          const relY = event.clientY - (rect.top + rect.height / 2);
+          gsap.to(el, {
+            x: relX * strength,
+            y: relY * strength,
+            duration: 0.4,
+            ease: 'power3.out'
+          });
+        });
+        el.addEventListener('mouseleave', () => {
+          gsap.to(el, {
+            x: 0,
+            y: 0,
+            duration: 0.7,
+            ease: 'elastic.out(1, 0.4)'
+          });
+        });
+      });
+    }
+
+    /* ----------------------------------------------------------
+       Hero — controlo tátil de vídeo + parallax
+       ---------------------------------------------------------- */
+    const heroVideo = document.getElementById('heroVideo');
+    const videoToggle = document.getElementById('videoToggle');
+
+    videoToggle.addEventListener('click', () => {
+      if (heroVideo.paused) {
+        heroVideo.play();
+        videoToggle.classList.remove('is-paused');
+      } else {
+        heroVideo.pause();
+        videoToggle.classList.add('is-paused');
+      }
+    });
+
+    if (!REDUCED) {
+      gsap.to('.hero__video-wrap video', {
+        scale: 1,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '.hero',
+          start: 'top top',
+          end: 'bottom top',
+          scrub: true
+        }
+      });
+
+      gsap.to('.hero__content', {
+        y: 120,
+        opacity: 0.3,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '.hero',
+          start: 'top top',
+          end: 'bottom top',
+          scrub: true
+        }
+      });
+    }
+
+    /* ----------------------------------------------------------
+       Manifesto — revelação palavra por palavra
+       ---------------------------------------------------------- */
+    const manifestoText = document.getElementById('manifestoText');
+    const rawWords = manifestoText.textContent.trim().split(/\s+/);
+    const accentWords = new Set(['diagnóstico', 'método', 'execução']);
+
+    manifestoText.innerHTML = rawWords
+      .map((word) => {
+        const clean = word.replace(/[.,!?]/g, '').toLowerCase();
+        const isAccent = accentWords.has(clean);
+        const wordHtml = isAccent ? '<em class="serif">' + word + '</em>' : word;
+        return '<span class="w">' + wordHtml + '</span>';
+      })
+      .join(' ');
+
+    gsap.to('.manifesto__text .w', {
+      opacity: 1,
+      stagger: 0.06,
+      ease: 'none',
+      scrollTrigger: {
+        trigger: '.manifesto',
+        start: 'top 72%',
+        end: 'bottom 60%',
+        scrub: true
+      }
+    });
+
+    /* ----------------------------------------------------------
+       Trajetória — galeria horizontal presa ao scroll
+       ---------------------------------------------------------- */
+    const hTrack = document.getElementById('hTrack');
+    const mm = gsap.matchMedia();
+
+    mm.add('(min-width: 768px)', () => {
+      if (REDUCED) return;
+
+      const getScrollLength = () => hTrack.scrollWidth - window.innerWidth + (window.innerWidth * 0.05);
+
+      const pinTween = gsap.to(hTrack, {
+        x: () => -getScrollLength(),
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '.trajectory',
+          start: 'top top',
+          end: () => '+=' + getScrollLength(),
+          pin: true,
+          scrub: 1,
+          invalidateOnRefresh: true,
+          anticipatePin: 1
+        }
+      });
+
+      return () => pinTween.scrollTrigger && pinTween.scrollTrigger.kill();
+    });
+
+    /* ----------------------------------------------------------
+       Cartões spotlight — brilho que segue o cursor
+       ---------------------------------------------------------- */
+    document.querySelectorAll('[data-spotlight]').forEach((card) => {
+      card.addEventListener('pointermove', (event) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', (event.clientX - rect.left) + 'px');
+        card.style.setProperty('--my', (event.clientY - rect.top) + 'px');
+      });
+    });
+
+    /* ----------------------------------------------------------
+       Método — linha de progresso preenchida pelo scroll
+       ---------------------------------------------------------- */
+    if (!REDUCED) {
+      gsap.to('#stepsFill', {
+        scaleY: 1,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '#steps',
+          start: 'top 65%',
+          end: 'bottom 70%',
+          scrub: true
+        }
+      });
+
+      document.querySelectorAll('.step-card').forEach((card) => {
+        gsap.to(card, {
+          borderColor: 'rgba(15, 61, 62, 0.45)',
+          ease: 'none',
+          scrollTrigger: {
+            trigger: card,
+            start: 'top 55%',
+            end: 'top 30%',
+            scrub: true,
+            onLeaveBack: () => gsap.set(card, { borderColor: 'rgba(11, 11, 13, 0.09)' })
+          }
+        });
+      });
+    }
+
+    /* ----------------------------------------------------------
+       Revelação genérica em scroll
+       ---------------------------------------------------------- */
+    if (!REDUCED) {
+      ScrollTrigger.batch('[data-reveal]', {
+        start: 'top 86%',
+        once: true,
+        onEnter: (batch) => {
+          gsap.to(batch, {
+            opacity: 1,
+            y: 0,
+            duration: 0.9,
+            stagger: 0.08,
+            ease: 'power3.out',
+            overwrite: true
+          });
+        }
+      });
+    } else {
+      document.querySelectorAll('[data-reveal]').forEach((el) => {
+        el.style.opacity = '1';
+        el.style.transform = 'none';
+      });
+    }
+
+    /* ----------------------------------------------------------
+       Quick drawer de contacto
+       ---------------------------------------------------------- */
+    const drawer = document.getElementById('drawer');
+    const drawerBackdrop = document.getElementById('drawerBackdrop');
+
+    function openDrawer() {
+      drawer.classList.add('is-open');
+      drawerBackdrop.classList.add('is-open');
+      drawer.setAttribute('aria-hidden', 'false');
+      if (menuOpen) closeMenu();
+      lenis.stop();
+      document.getElementById('drawerClose').focus();
+    }
+
+    function closeDrawer() {
+      drawer.classList.remove('is-open');
+      drawerBackdrop.classList.remove('is-open');
+      drawer.setAttribute('aria-hidden', 'true');
+      lenis.start();
+    }
+
+    document.querySelectorAll('[data-drawer-open]').forEach((btn) => {
+      btn.addEventListener('click', openDrawer);
+    });
+    document.getElementById('drawerClose').addEventListener('click', closeDrawer);
+    drawerBackdrop.addEventListener('click', closeDrawer);
+
+    /* ----------------------------------------------------------
+       Âncoras internas com Lenis
+       ---------------------------------------------------------- */
+    document.querySelectorAll('a[href^="#"]:not([data-transition])').forEach((link) => {
+      link.addEventListener('click', (event) => {
+        const id = link.getAttribute('href');
+        if (id === '#' || id.length < 2) return;
+        const target = document.querySelector(id);
+        if (!target) return;
+        event.preventDefault();
+        if (menuOpen) closeMenu();
+        lenis.scrollTo(target, { offset: 0, duration: 1.4 });
+      });
+    });
+
+    /* ----------------------------------------------------------
+       Ano dinâmico + refresh do ScrollTrigger
+       ---------------------------------------------------------- */
+    document.getElementById('year').textContent = String(new Date().getFullYear());
+
+    window.addEventListener('load', () => {
+      ScrollTrigger.refresh();
+    });
+
+    window.__snReady = true;
+  </script>
+
+  <!-- Rede de segurança: se alguma CDN falhar, o conteúdo nunca fica preso -->
+  <script>
+    'use strict';
+
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        if (window.__snReady) return;
+        document.body.classList.remove('is-locked');
+        const preloader = document.getElementById('preloader');
+        if (preloader) preloader.classList.add('is-done');
+        document.querySelectorAll('[data-reveal]').forEach((el) => {
+          el.style.opacity = '1';
+          el.style.transform = 'none';
+        });
+        const heroSpans = document.querySelectorAll('.hero__title .line > span');
+        heroSpans.forEach((span) => {
+          span.style.transform = 'translateY(0)';
+        });
+      }, 4000);
+    });
+  </script>
+</body>
+</html>
