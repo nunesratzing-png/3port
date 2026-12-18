@@ -4,13 +4,2089 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SEU NOME — Consultoria Estratégica | Decisões Melhores, Resultados Mensuráveis</title>
-  <meta name="description" content="Consultoria estratégica executiva para lideranças que exigem diagnóstico preciso, método disciplinado e execução lado a lado." />
+  <meta name="description" content="Consultoria estratégica executiva em Luanda, Angola — diagnóstico preciso, método disciplinado e execução lado a lado para lideranças que decidem com consequência." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* ============================================================
+       SEU NOME — CONSULTORIA ESTRATÉGICA · CSS EMBUTIDO
+       Obsidiana cinematográfica + Linho editorial · Luanda, Angola
+       ============================================================ */
+
+    :root {
+      --bg-dark: #08080A;
+      --surface-dark: #111115;
+      --border-dark: rgba(255, 255, 255, 0.09);
+      --bg-light: #F3F2ED;
+      --surface-light: #FFFFFF;
+      --border-light: rgba(11, 11, 13, 0.09);
+      --accent-volt: #C8F560;
+      --accent-emerald: #0F3D3E;
+      --text-on-dark: #F8F8FA;
+      --muted-on-dark: #8E8E98;
+      --text-on-light: #0B0B0D;
+      --muted-on-light: #5A5A65;
+      --font-display: 'Syne', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-serif: 'Instrument Serif', serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --ease-curtain: cubic-bezier(0.76, 0, 0.24, 1);
+      --pad-x: 5vw;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html.lenis,
+    html.lenis body {
+      height: auto;
+    }
+
+    .lenis.lenis-smooth {
+      scroll-behavior: auto !important;
+    }
+
+    .lenis.lenis-stopped {
+      overflow: hidden;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg-dark);
+      color: var(--text-on-dark);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    body.is-locked {
+      overflow: hidden;
+    }
+
+    ::selection {
+      background: var(--accent-volt);
+      color: var(--bg-dark);
+    }
+
+    img,
+    video {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      background: none;
+      border: none;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .serif {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1.12em;
+      letter-spacing: -0.01em;
+    }
+
+    /* ------------------------------------------------------------
+       Cursor customizado
+       ------------------------------------------------------------ */
+    .cursor-dot,
+    .cursor-ring {
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: 2000;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .cursor-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--accent-volt);
+    }
+
+    .cursor-ring {
+      width: 40px;
+      height: 40px;
+      border: 1px solid rgba(200, 245, 96, 0.55);
+      transition: width 0.35s var(--ease-curtain), height 0.35s var(--ease-curtain),
+        border-color 0.35s, background 0.35s;
+    }
+
+    body.cursor-hover .cursor-ring {
+      width: 68px;
+      height: 68px;
+      background: rgba(200, 245, 96, 0.12);
+      border-color: var(--accent-volt);
+    }
+
+    body.cursor-media .cursor-ring {
+      width: 90px;
+      height: 90px;
+      background: var(--accent-volt);
+      border-color: var(--accent-volt);
+    }
+
+    .cursor-ring::after {
+      content: attr(data-cursor-label);
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: 9px;
+      letter-spacing: 0.14em;
+      color: var(--bg-dark);
+      opacity: 0;
+      transition: opacity 0.25s;
+    }
+
+    body.cursor-media .cursor-ring::after {
+      opacity: 1;
+    }
+
+    @media (hover: none), (max-width: 768px) {
+      .cursor-dot,
+      .cursor-ring {
+        display: none;
+      }
+    }
+
+    /* ------------------------------------------------------------
+       Preloader
+       ------------------------------------------------------------ */
+    .preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 1500;
+      background: var(--bg-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.9s var(--ease-curtain), visibility 0s 0.9s;
+    }
+
+    .preloader.is-done {
+      transform: translateY(-100%);
+      visibility: hidden;
+    }
+
+    .preloader__brand {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1.6rem, 3.4vw, 2.8rem);
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+    }
+
+    .preloader__brand em {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      text-transform: none;
+      color: var(--accent-volt);
+      font-size: 1.12em;
+    }
+
+    .preloader__count {
+      position: absolute;
+      right: 5vw;
+      bottom: 4vh;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(5rem, 14vw, 12rem);
+      line-height: 0.9;
+      letter-spacing: -0.05em;
+      color: var(--text-on-dark);
+    }
+
+    .preloader__count sup {
+      font-size: 0.22em;
+      font-family: var(--font-mono);
+      letter-spacing: 0.16em;
+      color: var(--muted-on-dark);
+      vertical-align: super;
+    }
+
+    .preloader__bar {
+      position: absolute;
+      left: 5vw;
+      bottom: 4vh;
+      width: 32vw;
+      height: 2px;
+      background: rgba(255, 255, 255, 0.12);
+      overflow: hidden;
+    }
+
+    .preloader__bar span {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: var(--accent-volt);
+      transform: scaleX(0);
+      transform-origin: left;
+    }
+
+    .preloader__tag {
+      position: absolute;
+      left: 5vw;
+      top: 5vh;
+      color: var(--muted-on-dark);
+    }
+
+    /* ------------------------------------------------------------
+       Header glassmorphism flutuante
+       ------------------------------------------------------------ */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 900;
+      padding: 14px var(--pad-x);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      background: rgba(8, 8, 10, 0.72);
+      -webkit-backdrop-filter: blur(20px);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .header__monogram {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--text-on-dark);
+    }
+
+    .header__monogram .mark {
+      width: 26px;
+      height: 26px;
+      border: 1.5px solid var(--accent-volt);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 9px;
+      font-family: var(--font-mono);
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: var(--accent-volt);
+    }
+
+    .header__center {
+      display: none;
+      align-items: center;
+      gap: 22px;
+      color: var(--muted-on-dark);
+    }
+
+    .header__coords {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      min-width: 160px;
+      text-align: center;
+    }
+
+    .header__status {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border: 1px solid var(--border-dark);
+      border-radius: 999px;
+      color: var(--text-on-dark);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      white-space: nowrap;
+    }
+
+    .header__status i {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #4ADE80;
+      box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.6);
+      animation: pulse-dot 2s infinite;
+    }
+
+    @keyframes pulse-dot {
+      70% {
+        box-shadow: 0 0 0 9px rgba(74, 222, 128, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(74, 222, 128, 0);
+      }
+    }
+
+    .header__actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      overflow: hidden;
+      transition: color 0.35s;
+    }
+
+    .btn--volt {
+      background: var(--accent-volt);
+      color: var(--bg-dark);
+    }
+
+    .btn--volt::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--text-on-dark);
+      transform: translateY(101%);
+      border-radius: 50% 50% 0 0;
+      transition: transform 0.5s var(--ease-curtain);
+    }
+
+    .btn--volt:hover::before {
+      transform: translateY(0);
+      border-radius: 0;
+    }
+
+    .btn--volt span {
+      position: relative;
+      z-index: 1;
+    }
+
+    .btn--ghost {
+      border: 1px solid currentColor;
+      color: inherit;
+    }
+
+    .btn--ghost:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .menu-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      padding: 14px 4px;
+      color: var(--text-on-dark);
+    }
+
+    .menu-trigger__label {
+      display: inline-block;
+      min-width: 64px;
+      text-align: left;
+    }
+
+    @media (min-width: 1024px) {
+      .header__center {
+        display: flex;
+      }
+    }
+
+    @media (min-width: 1100px) {
+      .header__status {
+        display: inline-flex;
+      }
+    }
+
+    /* ------------------------------------------------------------
+       Menu full-screen
+       ------------------------------------------------------------ */
+    .menu {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: var(--bg-dark);
+      display: grid;
+      grid-template-columns: 1fr;
+      visibility: hidden;
+      clip-path: inset(0 0 100% 0);
+      transition: clip-path 0.85s var(--ease-curtain), visibility 0s 0.85s;
+    }
+
+    .menu.is-open {
+      visibility: visible;
+      clip-path: inset(0 0 0% 0);
+      transition: clip-path 0.85s var(--ease-curtain), visibility 0s;
+    }
+
+    .menu__nav {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 4px;
+      padding: 120px 6vw 60px;
+    }
+
+    .menu__link {
+      display: flex;
+      align-items: baseline;
+      gap: 22px;
+      padding: 8px 0;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(2.6rem, 6.5vw, 5.4rem);
+      line-height: 1;
+      letter-spacing: -0.04em;
+      text-transform: uppercase;
+      color: var(--text-on-dark);
+      opacity: 0;
+      transform: translateY(60px);
+      transition: opacity 0.45s, transform 0.55s var(--ease-curtain), padding-left 0.55s var(--ease-curtain);
+    }
+
+    .menu.is-open .menu__link {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .menu.is-open .menu__link:nth-child(1) { transition-delay: 0.25s; }
+    .menu.is-open .menu__link:nth-child(2) { transition-delay: 0.31s; }
+    .menu.is-open .menu__link:nth-child(3) { transition-delay: 0.37s; }
+    .menu.is-open .menu__link:nth-child(4) { transition-delay: 0.43s; }
+    .menu.is-open .menu__link:nth-child(5) { transition-delay: 0.49s; }
+
+    .menu__link .idx {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      color: var(--muted-on-dark);
+      transition: color 0.35s;
+    }
+
+    .menu__link .arrow {
+      opacity: 0;
+      transform: translateX(-14px);
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 0.5em;
+      color: var(--accent-volt);
+      transition: opacity 0.35s, transform 0.45s var(--ease-curtain);
+    }
+
+    .menu:hover .menu__link {
+      opacity: 0.25;
+    }
+
+    .menu:hover .menu__link:hover {
+      opacity: 1;
+      padding-left: 2.4vw;
+    }
+
+    .menu__link:hover .idx {
+      color: var(--accent-volt);
+    }
+
+    .menu__link:hover .arrow {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .menu__preview {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 120px 5vw 60px;
+      position: relative;
+    }
+
+    .menu__frame {
+      position: relative;
+      width: min(30vw, 380px);
+      aspect-ratio: 4 / 5;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border-dark);
+      background: var(--surface-dark);
+    }
+
+    .menu__frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transform: scale(1.08);
+      transition: opacity 0.55s, transform 0.9s var(--ease-curtain), filter 0.55s;
+    }
+
+    .menu__frame img.is-active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .menu__frame img.tint-warm { filter: saturate(1.1) contrast(1.05); }
+    .menu__frame img.tint-cool { filter: grayscale(1) contrast(1.1); }
+    .menu__frame img.tint-emerald { filter: sepia(0.5) hue-rotate(100deg) saturate(0.9); }
+    .menu__frame img.tint-volt { filter: none; }
+
+    .menu__frame .frame-tag {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      z-index: 2;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(8, 8, 10, 0.6);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      color: var(--text-on-dark);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .menu__foot {
+      position: absolute;
+      left: 6vw;
+      bottom: 5vh;
+      color: var(--muted-on-dark);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    @media (min-width: 1024px) {
+      .menu {
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+      .menu__preview {
+        display: flex;
+      }
+    }
+
+    /* ------------------------------------------------------------
+       Hero
+       ------------------------------------------------------------ */
+    .hero {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      min-height: 640px;
+      overflow: hidden;
+    }
+
+    .hero__video-wrap {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: var(--bg-dark);
+    }
+
+    .hero__video-wrap video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.06);
+      will-change: transform;
+    }
+
+    .hero__scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(to top, #08080A 8%, rgba(8, 8, 10, 0.4) 55%, rgba(8, 8, 10, 0.25) 100%);
+    }
+
+    .hero__content {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 0 var(--pad-x) 4vh;
+    }
+
+    .hero__label {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: var(--muted-on-dark);
+      margin-bottom: 24px;
+    }
+
+    .hero__label::before {
+      content: '';
+      width: 44px;
+      height: 1px;
+      background: var(--accent-volt);
+    }
+
+    .hero__title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(3.5rem, 8.5vw, 8rem);
+      line-height: 0.9;
+      letter-spacing: -0.04em;
+      text-transform: uppercase;
+      margin-bottom: 5vh;
+    }
+
+    .hero__title .line {
+      display: block;
+      overflow: hidden;
+    }
+
+    .hero__title .line > span {
+      display: inline-block;
+      transform: translateY(0);
+    }
+
+    .hero__title .serif {
+      color: var(--accent-volt);
+      text-transform: none;
+    }
+
+    .hero__bar {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 32px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border-dark);
+      flex-wrap: wrap;
+    }
+
+    .hero__sub {
+      max-width: 380px;
+      color: var(--muted-on-dark);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .hero__actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .hero__utils {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .video-toggle {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      border: 1px solid var(--border-dark);
+      background: rgba(8, 8, 10, 0.4);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      display: grid;
+      place-items: center;
+      transition: border-color 0.3s, background 0.3s;
+    }
+
+    .video-toggle:hover {
+      border-color: var(--accent-volt);
+    }
+
+    .video-toggle .ico {
+      display: grid;
+      place-items: center;
+    }
+
+    .video-toggle .ico-pause { display: block; }
+    .video-toggle .ico-play { display: none; }
+
+    .video-toggle.is-paused .ico-pause { display: none; }
+    .video-toggle.is-paused .ico-play { display: block; }
+
+    .scroll-hint {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted-on-dark);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      white-space: nowrap;
+    }
+
+    .scroll-hint .arrow {
+      display: inline-block;
+      animation: nudge 1.6s var(--ease-curtain) infinite;
+    }
+
+    @keyframes nudge {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(5px); }
+    }
+
+    /* ------------------------------------------------------------
+       Manifesto
+       ------------------------------------------------------------ */
+    .manifesto {
+      position: relative;
+      padding: 190px var(--pad-x);
+      background: var(--bg-dark);
+    }
+
+    .manifesto__inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .manifesto__kicker {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: var(--muted-on-dark);
+      margin-bottom: 40px;
+    }
+
+    .manifesto__text {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(2rem, 4.2vw, 3.8rem);
+      line-height: 1.14;
+      letter-spacing: -0.03em;
+    }
+
+    .manifesto__text .w {
+      display: inline-block;
+      opacity: 1;
+      margin-right: 0.28em;
+    }
+
+    .manifesto__text .serif {
+      color: var(--accent-volt);
+    }
+
+    /* ------------------------------------------------------------
+       Trajetória — pista horizontal
+       ------------------------------------------------------------ */
+    .trajectory {
+      position: relative;
+      background: var(--bg-dark);
+      overflow: hidden;
+    }
+
+    .trajectory__head {
+      padding: 110px var(--pad-x) 50px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted-on-dark);
+      margin-bottom: 18px;
+    }
+
+    .section-kicker::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-volt);
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(2.4rem, 5.4vw, 4.6rem);
+      line-height: 0.98;
+      letter-spacing: -0.04em;
+      text-transform: uppercase;
+    }
+
+    .section-title .serif {
+      text-transform: none;
+      font-weight: 400;
+    }
+
+    .trajectory__hint {
+      color: var(--muted-on-dark);
+      white-space: nowrap;
+    }
+
+    .h-scroll {
+      position: relative;
+    }
+
+    .h-track {
+      display: flex;
+      gap: 3vw;
+      padding: 0 var(--pad-x) 90px;
+      will-change: transform;
+    }
+
+    .h-panel {
+      position: relative;
+      flex: 0 0 auto;
+      min-width: 480px;
+      width: 84vw;
+      height: 520px;
+      border-radius: 28px;
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--border-dark);
+      overflow: hidden;
+    }
+
+    .h-panel__tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      opacity: 0.75;
+    }
+
+    .h-panel__num {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(5.4rem, 11vw, 9.5rem);
+      line-height: 0.86;
+      letter-spacing: -0.05em;
+    }
+
+    .h-panel__num sup {
+      font-size: 0.3em;
+      font-family: var(--font-mono);
+      letter-spacing: 0.1em;
+      vertical-align: super;
+    }
+
+    .h-panel__caption {
+      max-width: 340px;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-top: 18px;
+    }
+
+    .h-panel__bottom {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .h-panel__art {
+      flex-shrink: 0;
+    }
+
+    .panel--dark {
+      background: #121216;
+      color: var(--text-on-dark);
+    }
+
+    .panel--dark .h-panel__caption {
+      color: var(--muted-on-dark);
+    }
+
+    .panel--volt {
+      background: var(--accent-volt);
+      color: #08080A;
+      border-color: transparent;
+    }
+
+    .panel--volt .h-panel__tag,
+    .panel--volt .h-panel__caption {
+      color: rgba(8, 8, 10, 0.72);
+    }
+
+    .panel--emerald {
+      background: var(--accent-emerald);
+      color: #F8F8FA;
+      border-color: transparent;
+    }
+
+    .panel--emerald .h-panel__caption {
+      color: rgba(248, 248, 250, 0.72);
+    }
+
+    .panel--photo {
+      color: #F8F8FA;
+      border-color: transparent;
+      background: #1A1A1F;
+    }
+
+    .panel--photo .h-panel__bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .panel--photo .h-panel__bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .panel--photo::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(8, 8, 10, 0.9) 10%, rgba(8, 8, 10, 0.3) 60%);
+    }
+
+    .panel--photo > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .panel--photo .h-panel__caption {
+      color: rgba(248, 248, 250, 0.85);
+    }
+
+    .btn--ghost.on-volt {
+      border-color: rgba(8, 8, 10, 0.4);
+      color: #08080A;
+    }
+
+    .btn--ghost.on-volt:hover {
+      background: rgba(8, 8, 10, 0.1);
+    }
+
+    @media (min-width: 768px) {
+      .trajectory {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .trajectory__head {
+        padding: 0 var(--pad-x) 34px;
+      }
+      .h-panel {
+        width: 45vw;
+      }
+      .h-track {
+        padding-bottom: 0;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .h-scroll {
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+      .h-scroll::-webkit-scrollbar {
+        display: none;
+      }
+      .h-track {
+        padding-bottom: 60px;
+      }
+      .h-panel {
+        scroll-snap-align: center;
+      }
+    }
+
+    @media (min-width: 768px) and (prefers-reduced-motion: reduce) {
+      .trajectory {
+        height: auto;
+      }
+      .h-scroll {
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+      }
+      .h-track {
+        padding-bottom: 60px;
+      }
+      .h-panel {
+        scroll-snap-align: center;
+      }
+    }
+
+    /* ------------------------------------------------------------
+       Frentes de trabalho — grelha 2x2 com spotlight
+       ------------------------------------------------------------ */
+    .frentes {
+      padding: 150px var(--pad-x) 130px;
+      background: var(--bg-dark);
+    }
+
+    .frentes__head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 30px;
+      margin-bottom: 72px;
+    }
+
+    .frentes__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .spot-card {
+      --mx: 50%;
+      --my: 50%;
+      position: relative;
+      min-height: 360px;
+      background: #111115;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 24px;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .spot-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: radial-gradient(480px circle at var(--mx) var(--my), rgba(200, 245, 96, 0.1), transparent 65%);
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+
+    .spot-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      border-radius: 24px;
+      pointer-events: none;
+      background: radial-gradient(340px circle at var(--mx) var(--my), rgba(200, 245, 96, 0.35), transparent 70%);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      mask-composite: exclude;
+      padding: 1px;
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+
+    .spot-card:hover::before,
+    .spot-card:hover::after {
+      opacity: 1;
+    }
+
+    .spot-card__front {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+      transition: opacity 0.4s, transform 0.5s var(--ease-curtain);
+    }
+
+    .spot-card__top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .spot-card__idx {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted-on-dark);
+    }
+
+    .spot-card__icon {
+      width: 52px;
+      height: 52px;
+      border: 1px solid var(--border-dark);
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      color: var(--accent-volt);
+    }
+
+    .spot-card__title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1.7rem, 2.8vw, 2.5rem);
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      margin-top: auto;
+      padding-top: 40px;
+    }
+
+    .spot-card__back {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(160deg, #16161B 0%, #101014 100%);
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.45s, transform 0.55s var(--ease-curtain);
+      pointer-events: none;
+      overflow-y: auto;
+    }
+
+    .spot-card:hover .spot-card__front {
+      opacity: 0;
+      transform: translateY(-14px);
+      pointer-events: none;
+    }
+
+    .spot-card:hover .spot-card__back {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: all;
+    }
+
+    .spot-card__back-tag {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent-volt);
+    }
+
+    .spot-card__list {
+      list-style: none;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .spot-card__list li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border-dark);
+      font-size: 13.5px;
+      color: var(--text-on-dark);
+    }
+
+    .spot-card__list li::before {
+      content: '→';
+      color: var(--accent-volt);
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+
+    .spot-card__meta {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      color: var(--muted-on-dark);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .spot-card__meta strong {
+      color: var(--text-on-dark);
+      font-weight: 500;
+    }
+
+    @media (min-width: 900px) {
+      .frentes__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+    }
+
+    /* ------------------------------------------------------------
+       Sectores — grelha institucional estilo KPMG
+       ------------------------------------------------------------ */
+    .sectores {
+      margin: 0 var(--pad-x) 150px;
+    }
+
+    .sectores__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-bottom: 22px;
+    }
+
+    .sectores__head .mono {
+      color: var(--muted-on-dark);
+    }
+
+    .sectores__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .sector {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-height: 132px;
+      background: #111115;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 26px;
+      transition: border-color 0.35s, transform 0.35s;
+      overflow: hidden;
+    }
+
+    .sector:hover {
+      border-color: var(--accent-volt);
+      transform: translateY(-4px);
+    }
+
+    .sector__top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .sector__idx {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      color: var(--muted-on-dark);
+    }
+
+    .sector__icon {
+      width: 40px;
+      height: 40px;
+      border: 1px solid var(--border-dark);
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      color: var(--accent-volt);
+      flex-shrink: 0;
+    }
+
+    .sector__body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .sector__name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.05rem, 1.6vw, 1.35rem);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--text-on-dark);
+    }
+
+    .sector__arrow {
+      position: absolute;
+      top: 28px;
+      right: 28px;
+      font-size: 20px;
+      color: var(--muted-on-dark);
+      transform: rotate(0deg);
+      transition: transform 0.45s var(--ease-curtain), color 0.35s;
+    }
+
+    .sector:hover .sector__arrow {
+      transform: rotate(45deg) scale(1.15);
+      color: var(--accent-volt);
+    }
+
+    @media (min-width: 900px) {
+      .sectores__grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+    }
+
+    /* ------------------------------------------------------------
+       Método — sticky split em linho editorial
+       ------------------------------------------------------------ */
+    .metodo {
+      background: var(--bg-light);
+      color: var(--text-on-light);
+      padding: 150px var(--pad-x) 140px;
+    }
+
+    .metodo__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 60px;
+      max-width: 1360px;
+      margin: 0 auto;
+    }
+
+    .metodo__left .section-kicker {
+      color: var(--muted-on-light);
+    }
+
+    .metodo__left .section-kicker::before {
+      background: var(--accent-emerald);
+    }
+
+    .metodo__left .section-title .serif {
+      color: var(--accent-emerald);
+    }
+
+    .metodo__frame {
+      position: relative;
+      margin-top: 46px;
+      aspect-ratio: 4 / 5;
+      max-width: 460px;
+      border-radius: 24px;
+      overflow: hidden;
+      background: #E4E2DA;
+    }
+
+    .metodo__frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .metodo__seal {
+      position: absolute;
+      right: -18px;
+      top: 26px;
+      padding: 16px 20px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.6);
+      border: 1px solid var(--border-light);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 18px 50px rgba(11, 11, 13, 0.14);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-on-light);
+    }
+
+    .metodo__seal i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-emerald);
+    }
+
+    .steps {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+      padding-left: 34px;
+    }
+
+    .steps__rail {
+      position: absolute;
+      left: 5px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: rgba(11, 11, 13, 0.1);
+    }
+
+    .steps__fill {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--accent-emerald);
+      transform: scaleY(0);
+      transform-origin: top;
+    }
+
+    .step-card {
+      position: relative;
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 22px;
+      padding: 30px 32px;
+      box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.08);
+    }
+
+    .step-card::before {
+      content: '';
+      position: absolute;
+      left: -37px;
+      top: 36px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--bg-light);
+      border: 2px solid var(--accent-emerald);
+    }
+
+    .step-card__head {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+
+    .step-card__idx {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      color: var(--muted-on-light);
+    }
+
+    .step-card__title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.25rem, 2vw, 1.7rem);
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .step-card__title em {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent-emerald);
+    }
+
+    .step-card p {
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--muted-on-light);
+      max-width: 560px;
+    }
+
+    @media (min-width: 1024px) {
+      .metodo__grid {
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 90px;
+      }
+      .metodo__left {
+        position: sticky;
+        top: 110px;
+        align-self: start;
+      }
+    }
+
+    /* ------------------------------------------------------------
+       Cases — contraste claro editorial
+       ------------------------------------------------------------ */
+    .cases {
+      background: var(--bg-light);
+      color: var(--text-on-light);
+      padding: 0 var(--pad-x) 150px;
+    }
+
+    .cases__head {
+      max-width: 1360px;
+      margin: 0 auto 56px;
+    }
+
+    .cases__head .section-kicker {
+      color: var(--muted-on-light);
+    }
+
+    .cases__head .section-kicker::before {
+      background: var(--accent-emerald);
+    }
+
+    .cases__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      max-width: 1360px;
+      margin: 0 auto;
+    }
+
+    .case-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 26px;
+      padding: 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.08);
+    }
+
+    .case-card__top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .case-card__sector {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted-on-light);
+    }
+
+    .case-card__seal {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: var(--accent-emerald);
+      color: #F8F8FA;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .case-card__seal i {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-volt);
+    }
+
+    .case-card__impact {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(3rem, 6vw, 5.2rem);
+      line-height: 0.94;
+      letter-spacing: -0.045em;
+      color: var(--text-on-light);
+    }
+
+    .case-card__impact span {
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: 0.32em;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted-on-light);
+      display: block;
+      margin-top: 10px;
+    }
+
+    .case-card__chart {
+      border: 1px solid var(--border-light);
+      border-radius: 18px;
+      padding: 20px;
+      background: #FBFBF8;
+    }
+
+    .case-card__chart svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .case-card__chart .chart-line {
+      stroke: var(--accent-emerald);
+      stroke-width: 2.5;
+      fill: none;
+      stroke-linecap: round;
+    }
+
+    .case-card__chart .chart-area {
+      fill: rgba(15, 61, 62, 0.08);
+    }
+
+    .case-card__chart .chart-grid {
+      stroke: rgba(11, 11, 13, 0.08);
+      stroke-width: 1;
+    }
+
+    .case-card__chart .chart-dot {
+      fill: var(--accent-volt);
+      stroke: var(--accent-emerald);
+      stroke-width: 2;
+    }
+
+    .case-card__cols {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      border-top: 1px solid var(--border-light);
+      padding-top: 26px;
+    }
+
+    .case-col__label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted-on-light);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .case-col__label::before {
+      content: '';
+      width: 16px;
+      height: 1px;
+      background: var(--accent-emerald);
+    }
+
+    .case-col p {
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--text-on-light);
+    }
+
+    .case-col p.dim {
+      color: var(--muted-on-light);
+    }
+
+    @media (min-width: 900px) {
+      .case-card__cols {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (min-width: 1100px) {
+      .cases__grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .testemunho {
+      max-width: 880px;
+      margin: 120px auto 0;
+      text-align: center;
+    }
+
+    .testemunho blockquote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(1.6rem, 3.4vw, 2.9rem);
+      line-height: 1.24;
+      letter-spacing: -0.015em;
+      color: var(--text-on-light);
+    }
+
+    .testemunho blockquote .hl {
+      background: linear-gradient(transparent 62%, rgba(200, 245, 96, 0.65) 62%);
+    }
+
+    .testemunho figcaption {
+      margin-top: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      align-items: center;
+    }
+
+    .testemunho .assinatura {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.01em;
+    }
+
+    .testemunho .cargo {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted-on-light);
+    }
+
+    /* ------------------------------------------------------------
+       CTA final
+       ------------------------------------------------------------ */
+    .cta {
+      background: var(--bg-dark);
+      color: var(--text-on-dark);
+      padding: 170px var(--pad-x);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      bottom: -40%;
+      transform: translateX(-50%);
+      width: 80vw;
+      height: 60vh;
+      background: radial-gradient(closest-side, rgba(200, 245, 96, 0.12), transparent 75%);
+      pointer-events: none;
+    }
+
+    .cta .mono {
+      color: var(--muted-on-dark);
+      display: block;
+      margin-bottom: 24px;
+    }
+
+    .cta__title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(3rem, 8vw, 7.6rem);
+      line-height: 0.94;
+      letter-spacing: -0.045em;
+      text-transform: uppercase;
+      margin-bottom: 44px;
+      position: relative;
+    }
+
+    .cta__title .serif {
+      text-transform: none;
+      color: var(--accent-volt);
+    }
+
+    .cta__actions {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      position: relative;
+    }
+
+    /* ------------------------------------------------------------
+       Rodapé monumental
+       ------------------------------------------------------------ */
+    .footer {
+      background: var(--bg-dark);
+      color: var(--text-on-dark);
+      border-top: 1px solid var(--border-dark);
+      overflow: hidden;
+    }
+
+    .footer__wordmark {
+      padding: 90px var(--pad-x) 40px;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(3.6rem, 12.5vw, 13rem);
+      line-height: 0.85;
+      letter-spacing: -0.05em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      display: flex;
+      align-items: baseline;
+      gap: 0.12em;
+    }
+
+    .footer__wordmark em {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      text-transform: none;
+      color: var(--accent-volt);
+      font-size: 0.92em;
+    }
+
+    .footer__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 44px;
+      padding: 50px var(--pad-x) 70px;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .footer__col .mono {
+      color: var(--muted-on-dark);
+      display: block;
+      margin-bottom: 18px;
+    }
+
+    .footer__col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer__col a {
+      font-size: 15px;
+      color: var(--text-on-dark);
+      opacity: 0.85;
+      transition: opacity 0.3s, color 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer__col a:hover {
+      opacity: 1;
+      color: var(--accent-volt);
+    }
+
+    .footer__col a .arrow {
+      opacity: 0;
+      transform: translateX(-6px);
+      transition: opacity 0.3s, transform 0.4s var(--ease-curtain);
+      color: var(--accent-volt);
+      font-size: 13px;
+    }
+
+    .footer__col a:hover .arrow {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .footer__note {
+      max-width: 300px;
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--muted-on-dark);
+    }
+
+    .footer__bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      padding: 22px var(--pad-x) 30px;
+      border-top: 1px solid var(--border-dark);
+      color: var(--muted-on-dark);
+    }
+
+    .footer__bar .coords {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    @media (min-width: 900px) {
+      .footer__grid {
+        grid-template-columns: 2fr 1fr 1.2fr;
+      }
+    }
+
+    /* ------------------------------------------------------------
+       Quick drawer de contacto
+       ------------------------------------------------------------ */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(8, 8, 10, 0.55);
+      -webkit-backdrop-filter: blur(4px);
+      backdrop-filter: blur(4px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.45s, visibility 0s 0.45s;
+    }
+
+    .drawer-backdrop.is-open {
+      opacity: 1;
+      visibility: visible;
+      transition: opacity 0.45s, visibility 0s;
+    }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 100vh;
+      width: min(440px, 92vw);
+      z-index: 1100;
+      background: var(--surface-dark);
+      border-left: 1px solid var(--border-dark);
+      transform: translateX(102%);
+      transition: transform 0.65s var(--ease-curtain);
+      display: flex;
+      flex-direction: column;
+      padding: 34px;
+      overflow-y: auto;
+    }
+
+    .drawer.is-open {
+      transform: translateX(0);
+    }
+
+    .drawer__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 30px;
+    }
+
+    .drawer__head .mono {
+      color: var(--muted-on-dark);
+    }
+
+    .drawer__close {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--border-dark);
+      display: grid;
+      place-items: center;
+      font-size: 16px;
+      transition: border-color 0.3s, color 0.3s, transform 0.4s var(--ease-curtain);
+    }
+
+    .drawer__close:hover {
+      border-color: var(--accent-volt);
+      color: var(--accent-volt);
+      transform: rotate(90deg);
+    }
+
+    .drawer__title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1.7rem, 4vw, 2.3rem);
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .drawer__title .serif {
+      text-transform: none;
+      color: var(--accent-volt);
+    }
+
+    .drawer__sub {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--muted-on-dark);
+      margin-bottom: 32px;
+    }
+
+    .drawer__list {
+      list-style: none;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .drawer__list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 20px 4px;
+      border-bottom: 1px solid var(--border-dark);
+      transition: padding-left 0.4s var(--ease-curtain), color 0.3s;
+    }
+
+    .drawer__list a:hover {
+      padding-left: 12px;
+      color: var(--accent-volt);
+    }
+
+    .drawer__list .label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted-on-dark);
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .drawer__list .value {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .drawer__list .arrow {
+      color: var(--accent-volt);
+      font-size: 18px;
+    }
+
+    .drawer__foot {
+      margin-top: auto;
+      padding-top: 30px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted-on-dark);
+    }
+
+    .drawer__foot i {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #4ADE80;
+      animation: pulse-dot 2s infinite;
+    }
+
+    /* ------------------------------------------------------------
+       Acessibilidade e movimento reduzido
+       ------------------------------------------------------------ */
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .cursor-dot,
+      .cursor-ring {
+        display: none;
+      }
+    }
+  </style>
 </head>
-<body class="is-locked">
+<body>
 
   <!-- Cursor customizado -->
   <div class="cursor-dot" aria-hidden="true"></div>
@@ -18,70 +2094,60 @@
 
   <!-- Preloader -->
   <div class="preloader" id="preloader" aria-hidden="true">
-    <span class="preloader__tag mono">Consultoria Estratégica Executiva</span>
+    <span class="preloader__tag mono">Consultoria Estratégica Executiva · Luanda</span>
     <div class="preloader__brand">SEU <em>nome</em></div>
     <div class="preloader__bar"><span id="preloaderBar"></span></div>
     <div class="preloader__count"><span id="preloaderCount">000</span><sup>%</sup></div>
   </div>
 
-  <!-- Cortina de transição entre páginas -->
-  <div class="page-transition" id="pageTransition" aria-hidden="true">
-    <div class="page-transition__logo">SEU <em>nome</em></div>
-    <div class="page-transition__status mono">A carregar...</div>
-  </div>
-
-  <!-- Header -->
+  <!-- Header glassmorphism -->
   <header class="header" id="header">
-    <div class="header__blend">
-      <a class="header__monogram" href="index.html" data-transition>
-        <span class="mark">SN</span>
-        <span>SN — Consultoria</span>
-      </a>
-      <div class="header__center">
-        <span class="header__coords" id="headerCoords">38.7223° N · 9.1393° W</span>
-      </div>
-      <div class="header__actions">
-        <button class="btn btn--volt" data-magnetic data-drawer-open>
-          <span>Agendar</span>
-        </button>
-        <button class="menu-trigger" id="menuTrigger" data-magnetic aria-expanded="false" aria-controls="menu">
-          <span class="menu-trigger__label" id="menuTriggerLabel">Menu +</span>
-        </button>
-      </div>
+    <a class="header__monogram" href="#inicio">
+      <span class="mark">SN</span>
+      <span>SN — Consultoria</span>
+    </a>
+    <div class="header__center">
+      <span class="header__coords" id="headerCoords">Luanda · --:-- WAT</span>
     </div>
-    <div class="header__status mono" id="headerStatus">
-      <i></i> Disponível para novos projetos
+    <div class="header__actions">
+      <span class="header__status mono"><i></i> Disponível para novos projetos</span>
+      <button class="btn btn--volt" data-magnetic data-drawer-open>
+        <span>Agendar</span>
+      </button>
+      <button class="menu-trigger" id="menuTrigger" data-magnetic aria-expanded="false" aria-controls="menu">
+        <span class="menu-trigger__label" id="menuTriggerLabel">Menu +</span>
+      </button>
     </div>
   </header>
 
   <!-- Menu full-screen -->
   <nav class="menu" id="menu" aria-hidden="true">
     <div class="menu__nav">
-      <a class="menu__link" href="index.html" data-transition data-preview="img/foto.jpg" data-tint="tint-volt">
+      <a class="menu__link" href="#inicio" data-tint="tint-volt" data-tag="Início — Vista geral">
         <span class="idx">01</span><span class="txt">Início</span><span class="arrow">→</span>
       </a>
-      <a class="menu__link" href="sobre.html" data-transition data-preview="img/foto.jpg" data-tint="tint-warm">
+      <a class="menu__link" href="#sobre" data-tint="tint-warm" data-tag="Sobre — Manifesto">
         <span class="idx">02</span><span class="txt">Sobre</span><span class="arrow">→</span>
       </a>
-      <a class="menu__link" href="servicos.html" data-transition data-preview="img/foto.jpg" data-tint="tint-cool">
+      <a class="menu__link" href="#servicos" data-tint="tint-cool" data-tag="Serviços — Frentes de trabalho">
         <span class="idx">03</span><span class="txt">Serviços</span><span class="arrow">→</span>
       </a>
-      <a class="menu__link" href="cases.html" data-transition data-preview="img/foto.jpg" data-tint="tint-emerald">
+      <a class="menu__link" href="#cases" data-tint="tint-emerald" data-tag="Cases — Resultados">
         <span class="idx">04</span><span class="txt">Cases</span><span class="arrow">→</span>
       </a>
-      <a class="menu__link" href="#contacto" data-preview="img/foto.jpg" data-tint="tint-volt">
+      <a class="menu__link" href="#contacto" data-tint="tint-volt" data-tag="Contacto — Falemos">
         <span class="idx">05</span><span class="txt">Contacto</span><span class="arrow">→</span>
       </a>
     </div>
     <div class="menu__preview" aria-hidden="true">
       <div class="menu__frame">
-        <img src="img/foto.jpg" alt="" class="tint-volt is-active" data-frame-img />
+        <img src="img/foto.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1200&auto=format&fit=crop';" alt="" class="tint-volt" id="menuImg" />
         <span class="frame-tag mono" id="frameTag">Início — Vista geral</span>
       </div>
     </div>
     <div class="menu__foot mono">
-      <span>Lisboa · 38.7223° N, 9.1393° W</span>
-      <span>GMT +0 — Disponível mundialmente</span>
+      <span>Luanda, Angola · 8.8383° S, 13.2344° E</span>
+      <span>WAT (UTC+1) — Disponível mundialmente</span>
     </div>
   </nav>
 
@@ -90,22 +2156,24 @@
     <!-- Secção 02 — Hero -->
     <section class="hero" id="inicio">
       <div class="hero__video-wrap">
-        <video id="heroVideo" autoplay muted loop playsinline poster="img/foto.jpg" src="video/hero.mp4"></video>
+        <video id="heroVideo" autoplay muted loop playsinline poster="img/foto.jpg">
+          <source src="https://videos.pexels.com/video-files/3129671/3129671-hd_1920_1080_30fps.mp4" type="video/mp4" />
+          <source src="video/hero.mp4" type="video/mp4" />
+        </video>
       </div>
       <div class="hero__scrim"></div>
       <div class="hero__content">
-        <p class="hero__label mono" data-reveal>Estratégia · Governança · Performance</p>
+        <p class="hero__label mono">Estratégia · Governança · Performance</p>
         <h1 class="hero__title">
           <span class="line"><span>Decisões melhores.</span></span>
           <span class="line"><span><em class="serif">Resultados</em> mensuráveis.</span></span>
         </h1>
         <div class="hero__bar">
-          <p class="hero__sub" data-reveal>Aconselho conselhos de administração e equipas executivas em momentos decisivos — da leitura rigorosa do contexto à execução disciplinada que transforma intenção em resultado auditado.</p>
-          <div class="hero__actions" data-reveal>
+          <p class="hero__sub">Consultoria executiva para conselhos que exigem resultados auditados — não relatórios.</p>
+          <div class="hero__actions">
             <button class="btn btn--volt" data-magnetic data-drawer-open><span>Agendar conversa</span></button>
-            <a class="btn btn--ghost" href="cases.html" data-transition data-magnetic><span>Ver casos reais</span></a>
           </div>
-          <div class="hero__utils" data-reveal>
+          <div class="hero__utils">
             <button class="video-toggle" id="videoToggle" aria-label="Pausar ou reproduzir vídeo de fundo">
               <span class="ico ico-pause">
                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="2.5" y="1.5" width="3" height="11" rx="1" fill="#C8F560"/><rect x="8.5" y="1.5" width="3" height="11" rx="1" fill="#C8F560"/></svg>
@@ -121,9 +2189,9 @@
     </section>
 
     <!-- Secção 03 — Manifesto -->
-    <section class="manifesto" id="manifesto">
+    <section class="manifesto" id="sobre">
       <div class="manifesto__inner">
-        <p class="manifesto__kicker mono" data-reveal>/ Manifesto</p>
+        <p class="manifesto__kicker mono">/ Manifesto</p>
         <p class="manifesto__text" id="manifestoText">Sair do improviso exige mais do que boas intenções. Exige diagnóstico preciso, método disciplinado e execução lado a lado.</p>
       </div>
     </section>
@@ -131,51 +2199,59 @@
     <!-- Secção 04 — Trajetória horizontal -->
     <section class="trajectory" id="trajetoria">
       <div class="trajectory__head">
-        <div data-reveal>
+        <div>
           <p class="section-kicker mono">/ Trajetória em números</p>
           <h2 class="section-title">Uma década e meia<br />de <span class="serif">decisões difíceis</span></h2>
         </div>
-        <span class="trajectory__hint mono" data-reveal>Scroll → a pista desliza</span>
+        <span class="trajectory__hint mono">Scroll → a pista desliza</span>
       </div>
       <div class="h-scroll">
         <div class="h-track" id="hTrack">
 
           <article class="h-panel panel--dark">
             <span class="h-panel__tag">/01 Trajetória</span>
-            <div>
-              <div class="h-panel__num">12<sup>+ ANOS</sup></div>
-              <p class="h-panel__caption">de experiência executiva em conselhos de administração, comités executivos e funções de direção geral em grupos nacionais e internacionais.</p>
+            <div class="h-panel__bottom">
+              <div>
+                <div class="h-panel__num">12<sup>+ ANOS</sup></div>
+                <p class="h-panel__caption">de experiência executiva em conselhos de administração e direções gerais.</p>
+              </div>
+              <svg class="h-panel__art" width="180" height="110" viewBox="0 0 150 86" fill="none" aria-hidden="true">
+                <rect x="0" y="52" width="16" height="34" rx="3" fill="rgba(255,255,255,0.14)"/>
+                <rect x="24" y="40" width="16" height="46" rx="3" fill="rgba(255,255,255,0.22)"/>
+                <rect x="48" y="30" width="16" height="56" rx="3" fill="rgba(255,255,255,0.32)"/>
+                <rect x="72" y="20" width="16" height="66" rx="3" fill="rgba(255,255,255,0.5)"/>
+                <rect x="96" y="10" width="16" height="76" rx="3" fill="rgba(255,255,255,0.7)"/>
+                <rect x="120" y="0" width="16" height="86" rx="3" fill="#C8F560"/>
+              </svg>
             </div>
-            <svg class="h-panel__art" width="150" height="86" viewBox="0 0 150 86" fill="none" aria-hidden="true">
-              <rect x="0" y="52" width="16" height="34" rx="3" fill="rgba(255,255,255,0.14)"/>
-              <rect x="24" y="40" width="16" height="46" rx="3" fill="rgba(255,255,255,0.22)"/>
-              <rect x="48" y="30" width="16" height="56" rx="3" fill="rgba(255,255,255,0.32)"/>
-              <rect x="72" y="20" width="16" height="66" rx="3" fill="rgba(255,255,255,0.5)"/>
-              <rect x="96" y="10" width="16" height="76" rx="3" fill="rgba(255,255,255,0.7)"/>
-              <rect x="120" y="0" width="16" height="86" rx="3" fill="#C8F560"/>
-            </svg>
           </article>
 
           <article class="h-panel panel--volt">
             <span class="h-panel__tag">/02 Entregas</span>
-            <div>
-              <div class="h-panel__num">85<sup>+ PROJETOS</sup></div>
-              <p class="h-panel__caption">entregues com escopo e resultado auditados — planos estratégicos, reestruturações operacionais e programas de performance com metas acordadas por escrito.</p>
+            <div class="h-panel__bottom">
+              <div>
+                <div class="h-panel__num">85<sup>+ PROJETOS</sup></div>
+                <p class="h-panel__caption">entregues com escopo e resultado auditados por escrito.</p>
+              </div>
+              <svg class="h-panel__art" width="200" height="120" viewBox="0 0 170 90" fill="none" aria-hidden="true">
+                <path d="M4 82 C 40 78, 58 60, 82 46 S 132 22, 166 6" stroke="#08080A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <path d="M4 82 C 40 78, 58 60, 82 46 S 132 22, 166 6 L 166 90 L 4 90 Z" fill="rgba(8,8,10,0.08)"/>
+                <circle cx="82" cy="46" r="5" fill="#08080A"/>
+                <path d="M152 4 L 166 6 L 164 20" stroke="#08080A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
             </div>
-            <svg class="h-panel__art" width="170" height="90" viewBox="0 0 170 90" fill="none" aria-hidden="true">
-              <path d="M4 82 C 40 78, 58 60, 82 46 S 132 22, 166 6" stroke="#08080A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-              <path d="M4 82 C 40 78, 58 60, 82 46 S 132 22, 166 6 L 166 90 L 4 90 Z" fill="rgba(8,8,10,0.08)"/>
-              <circle cx="82" cy="46" r="5" fill="#08080A"/>
-              <path d="M152 4 L 166 6 L 164 20" stroke="#08080A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
           </article>
 
           <article class="h-panel panel--photo">
-            <div class="h-panel__bg"><img src="img/foto.jpg" alt="Retrato editorial" /></div>
+            <div class="h-panel__bg">
+              <img src="img/foto.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1600&auto=format&fit=crop';" alt="Retrato editorial" />
+            </div>
             <span class="h-panel__tag">/03 Alcance</span>
-            <div>
-              <div class="h-panel__num">40<sup>+ EMPRESAS</sup></div>
-              <p class="h-panel__caption">transformadas em 8 sectores — da banca ao sector público, da energia à tecnologia — com metodologias adaptadas à realidade de cada indústria.</p>
+            <div class="h-panel__bottom">
+              <div>
+                <div class="h-panel__num">40<sup>+ EMPRESAS</sup></div>
+                <p class="h-panel__caption">transformadas em 8 sectores de indústria.</p>
+              </div>
             </div>
           </article>
 
@@ -183,9 +2259,9 @@
             <span class="h-panel__tag">/04 Recorrência</span>
             <div>
               <div class="h-panel__num">98<sup>% RETENÇÃO</sup></div>
-              <p class="h-panel__caption">de clientes que regressam para um segundo mandato ou recomendam a parceira de confiança — a prova mais honesta de que o método se sustenta nos resultados.</p>
+              <p class="h-panel__caption">de clientes que regressam para um segundo mandato.</p>
             </div>
-            <div class="h-panel__art" style="position: static;">
+            <div>
               <button class="btn btn--ghost on-volt" data-magnetic data-drawer-open><span>Agendar conversa</span></button>
             </div>
           </article>
@@ -195,17 +2271,16 @@
     </section>
 
     <!-- Secção 05A — Frentes de trabalho -->
-    <section class="frentes" id="frentes">
+    <section class="frentes" id="servicos">
       <div class="frentes__head">
-        <div data-reveal>
+        <div>
           <p class="section-kicker mono">/ Frentes de trabalho</p>
           <h2 class="section-title">Onde entrego<br /><span class="serif">valor comprovado</span></h2>
         </div>
-        <p class="mono" style="color: var(--muted-on-dark); max-width: 300px; line-height: 1.8;" data-reveal>Passe o cursor sobre cada frente para revelar o escopo detalhado, os entregáveis-chave e o prazo típico de intervenção.</p>
       </div>
       <div class="frentes__grid">
 
-        <article class="spot-card" data-spotlight data-reveal>
+        <article class="spot-card" data-spotlight>
           <div class="spot-card__front">
             <div class="spot-card__top">
               <span class="spot-card__idx">/01</span>
@@ -217,7 +2292,6 @@
           </div>
           <div class="spot-card__back">
             <span class="spot-card__back-tag">Escopo detalhado</span>
-            <p>Definição da tese de crescimento, priorização de mercados e linhas de negócio, e desenho do roteiro de execução com metas trimestrais auditáveis.</p>
             <ul class="spot-card__list">
               <li>Diagnóstico estratégico de 360°</li>
               <li>Plano de crescimento com casos de negócio</li>
@@ -227,7 +2301,7 @@
           </div>
         </article>
 
-        <article class="spot-card" data-spotlight data-reveal>
+        <article class="spot-card" data-spotlight>
           <div class="spot-card__front">
             <div class="spot-card__top">
               <span class="spot-card__idx">/02</span>
@@ -239,17 +2313,16 @@
           </div>
           <div class="spot-card__back">
             <span class="spot-card__back-tag">Escopo detalhado</span>
-            <p>Modernização do modelo de governança, agendas de conselho com valor real e preparação rigorosa de decisões de investimento, risco e sucessão.</p>
             <ul class="spot-card__list">
               <li>Avaliação e redesign do modelo de governança</li>
               <li>Manual de comités e políticas de delegação</li>
-              <li>Programa de onboarding e avaliação de conselheiros</li>
+              <li>Onboarding e avaliação de conselheiros</li>
             </ul>
             <div class="spot-card__meta"><span>Prazo típico</span><strong>6 — 10 semanas</strong></div>
           </div>
         </article>
 
-        <article class="spot-card" data-spotlight data-reveal>
+        <article class="spot-card" data-spotlight>
           <div class="spot-card__front">
             <div class="spot-card__top">
               <span class="spot-card__idx">/03</span>
@@ -261,17 +2334,16 @@
           </div>
           <div class="spot-card__back">
             <span class="spot-card__back-tag">Escopo detalhado</span>
-            <p>Mapeamento de custos e processos de ponta a ponta, desenho do modelo operativo-alvo e condução dos programas de redução de desperdício sem perda de capacidade.</p>
             <ul class="spot-card__list">
               <li>Análise de custos e cadeia de valor</li>
               <li>Modelo operativo-alvo e plano de transição</li>
-              <li>Torre de controlo de execução com metas semanais</li>
+              <li>Torre de controlo com metas semanais</li>
             </ul>
             <div class="spot-card__meta"><span>Prazo típico</span><strong>10 — 16 semanas</strong></div>
           </div>
         </article>
 
-        <article class="spot-card" data-spotlight data-reveal>
+        <article class="spot-card" data-spotlight>
           <div class="spot-card__front">
             <div class="spot-card__top">
               <span class="spot-card__idx">/04</span>
@@ -283,11 +2355,10 @@
           </div>
           <div class="spot-card__back">
             <span class="spot-card__back-tag">Escopo detalhado</span>
-            <p>Da ambição tecnológica ao caso de negócio: seleção de plataformas, reengenharia de processos com dados no centro e gestão da mudança que faz a adoção acontecer.</p>
             <ul class="spot-card__list">
               <li>Roteiro digital com priorização por valor</li>
-              <li>Arquitetura de dados e casos de uso analíticos</li>
-              <li>Programa de adoção e capacitação de equipas</li>
+              <li>Arquitetura de dados e casos de uso</li>
+              <li>Programa de adoção e capacitação</li>
             </ul>
             <div class="spot-card__meta"><span>Prazo típico</span><strong>12 — 20 semanas</strong></div>
           </div>
@@ -297,14 +2368,14 @@
     </section>
 
     <!-- Secção 05B — Sectores -->
-    <section class="sectores" id="sectores" data-reveal>
+    <section class="sectores" id="sectores">
       <div class="sectores__head">
         <span class="mono">Sectores de especialização</span>
         <span class="mono">8 indústrias · 40+ transformações</span>
       </div>
       <div class="sectores__grid">
 
-        <a class="sector" href="servicos.html" data-transition>
+        <div class="sector">
           <div class="sector__top-row">
             <span class="sector__idx">01</span>
             <span class="sector__icon">
@@ -313,12 +2384,11 @@
           </div>
           <div class="sector__body">
             <h3 class="sector__name">Banca & Mercado de Capitais</h3>
-            <p class="sector__desc">Rentabilidade, risco e conformidade em mercados regulados.</p>
           </div>
           <span class="sector__arrow">↗</span>
-        </a>
+        </div>
 
-        <a class="sector" href="servicos.html" data-transition>
+        <div class="sector">
           <div class="sector__top-row">
             <span class="sector__idx">02</span>
             <span class="sector__icon">
@@ -327,12 +2397,11 @@
           </div>
           <div class="sector__body">
             <h3 class="sector__name">Energia & Recursos Naturais</h3>
-            <p class="sector__desc">Transição energética com disciplina de capital.</p>
           </div>
           <span class="sector__arrow">↗</span>
-        </a>
+        </div>
 
-        <a class="sector" href="servicos.html" data-transition>
+        <div class="sector">
           <div class="sector__top-row">
             <span class="sector__idx">03</span>
             <span class="sector__icon">
@@ -341,12 +2410,11 @@
           </div>
           <div class="sector__body">
             <h3 class="sector__name">Infraestruturas & Logística</h3>
-            <p class="sector__desc">Projetos de capital entregues a tempo e custo.</p>
           </div>
           <span class="sector__arrow">↗</span>
-        </a>
+        </div>
 
-        <a class="sector" href="servicos.html" data-transition>
+        <div class="sector">
           <div class="sector__top-row">
             <span class="sector__idx">04</span>
             <span class="sector__icon">
@@ -355,12 +2423,11 @@
           </div>
           <div class="sector__body">
             <h3 class="sector__name">Sector Público & Institucional</h3>
-            <p class="sector__desc">Execução de reforma com credibilidade pública.</p>
           </div>
           <span class="sector__arrow">↗</span>
-        </a>
+        </div>
 
-        <a class="sector" href="servicos.html" data-transition>
+        <div class="sector">
           <div class="sector__top-row">
             <span class="sector__idx">05</span>
             <span class="sector__icon">
@@ -369,12 +2436,11 @@
           </div>
           <div class="sector__body">
             <h3 class="sector__name">Private Enterprise</h3>
-            <p class="sector__desc">Famílias empresariais e capital de crescimento.</p>
           </div>
           <span class="sector__arrow">↗</span>
-        </a>
+        </div>
 
-        <a class="sector" href="servicos.html" data-transition>
+        <div class="sector">
           <div class="sector__top-row">
             <span class="sector__idx">06</span>
             <span class="sector__icon">
@@ -383,10 +2449,9 @@
           </div>
           <div class="sector__body">
             <h3 class="sector__name">Tecnologia & Telecomunicações</h3>
-            <p class="sector__desc">Escala e margem em mercados de rápida mutação.</p>
           </div>
           <span class="sector__arrow">↗</span>
-        </a>
+        </div>
 
       </div>
     </section>
@@ -395,46 +2460,46 @@
     <section class="metodo" id="metodo">
       <div class="metodo__grid">
         <div class="metodo__left">
-          <p class="section-kicker mono" data-reveal>/ O método</p>
-          <h2 class="section-title" data-reveal>Do primeiro contato<br />ao <span class="serif">resultado</span></h2>
-          <div class="metodo__frame" data-reveal>
-            <img src="img/foto.jpg" alt="Sessão executiva de trabalho" />
+          <p class="section-kicker mono">/ O método</p>
+          <h2 class="section-title">Do primeiro contato<br />ao <span class="serif">resultado</span></h2>
+          <div class="metodo__frame">
+            <img src="img/foto.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1200&auto=format&fit=crop';" alt="Sessão executiva de trabalho" />
             <div class="metodo__seal"><i></i> Presença contínua · Sem delegar a pensar</div>
           </div>
         </div>
         <div class="steps" id="steps">
           <div class="steps__rail"><span class="steps__fill" id="stepsFill"></span></div>
 
-          <article class="step-card" data-reveal>
+          <article class="step-card">
             <div class="step-card__head">
               <span class="step-card__idx">01</span>
               <h3 class="step-card__title">Escuta e <em>diagnóstico</em></h3>
             </div>
-            <p>Antes de qualquer recomendação, imersão completa na realidade da organização: conversas com a liderança, leitura dos números, análise do mercado e identificação honesta das restrições que condicionam tudo o resto.</p>
+            <p>Imersão completa na realidade da organização — conversas, números e restrições — antes de qualquer recomendação.</p>
           </article>
 
-          <article class="step-card" data-reveal>
+          <article class="step-card">
             <div class="step-card__head">
               <span class="step-card__idx">02</span>
               <h3 class="step-card__title">Hipóteses e <em>plano</em></h3>
             </div>
-            <p>Construção conjunta das hipóteses de valor, testadas contra dados e contra a realidade operacional. O plano final define prioridades, metas trimestrais, responsáveis e o preço de cada escolha — sem ambiguidade.</p>
+            <p>Hipóteses testadas contra dados e transformadas num plano com prioridades, metas e responsáveis claros.</p>
           </article>
 
-          <article class="step-card" data-reveal>
+          <article class="step-card">
             <div class="step-card__head">
               <span class="step-card__idx">03</span>
               <h3 class="step-card__title">Execução <em>lado a lado</em></h3>
             </div>
-            <p>Não entrego um relatório e desapareço. Trabalho dentro da organização, em cadência semanal com as equipas, removendo bloqueios, afinando a rota e mantendo a liderança focada nas decisões que só ela pode tomar.</p>
+            <p>Trabalho dentro da organização, em cadência semanal, removendo bloqueios e mantendo a liderança focada nas decisões que só ela pode tomar.</p>
           </article>
 
-          <article class="step-card" data-reveal>
+          <article class="step-card">
             <div class="step-card__head">
               <span class="step-card__idx">04</span>
               <h3 class="step-card__title">Resultado e <em>autonomia</em></h3>
             </div>
-            <p>O encerramento mede tudo o que foi acordado no início — e transfere o método para dentro de casa. A organização fica com rotinas, instrumentos e confiança para sustentar o resultado sem dependência externa.</p>
+            <p>Medimos tudo o que foi acordado no início — e transferimos o método para dentro de casa.</p>
           </article>
 
         </div>
@@ -443,13 +2508,13 @@
 
     <!-- Secção 06B — Cases -->
     <section class="cases" id="cases">
-      <div class="cases__head" data-reveal>
+      <div class="cases__head">
         <p class="section-kicker mono">/ Resultados em campo</p>
         <h2 class="section-title">Casos que resistem<br /><span class="serif">ao escrutínio</span></h2>
       </div>
       <div class="cases__grid">
 
-        <article class="case-card" data-reveal>
+        <article class="case-card">
           <div class="case-card__top">
             <span class="case-card__sector">Retail & Distribuição · 14 meses</span>
             <span class="case-card__seal"><i></i> Impacto auditado</span>
@@ -470,20 +2535,20 @@
           <div class="case-card__cols">
             <div class="case-col">
               <span class="case-col__label">Desafio</span>
-              <p class="dim">Rede com 40 lojas a perder quota para operadores digitais, margens comprimidas e um plano de expansão sem funding garantido.</p>
+              <p class="dim">Rede de 40 lojas a perder quota para operadores digitais.</p>
             </div>
             <div class="case-col">
               <span class="case-col__label">Alavancas</span>
-              <p>Reposicionamento da proposta de valor, redesign do modelo de pricing, canal digital lançado em 5 meses e disciplined portfolio review das lojas deficitárias.</p>
+              <p>Reposicionamento, pricing e canal digital lançado em 5 meses.</p>
             </div>
             <div class="case-col">
               <span class="case-col__label">Resultado</span>
-              <p class="dim">Receita +32%, EBITDA a triplicar em 14 meses e um plano de expansão financiado com base em métricas auditadas.</p>
+              <p class="dim">EBITDA a triplicar e expansão financiada com métricas auditadas.</p>
             </div>
           </div>
         </article>
 
-        <article class="case-card" data-reveal>
+        <article class="case-card">
           <div class="case-card__top">
             <span class="case-card__sector">Indústria & Manufacturing · 11 meses</span>
             <span class="case-card__seal"><i></i> Impacto auditado</span>
@@ -504,23 +2569,23 @@
           <div class="case-card__cols">
             <div class="case-col">
               <span class="case-col__label">Desafio</span>
-              <p class="dim">Grupo industrial com três unidades produtivas, custos fixos fora de controlo e um conselho dividido sobre onde cortar sem matar capacidade.</p>
+              <p class="dim">Três unidades produtivas com custos fixos fora de controlo.</p>
             </div>
             <div class="case-col">
               <span class="case-col__label">Alavancas</span>
-              <p>Mapeamento de custos de ponta a ponta, consolidação de apoio administrativo, renegociação da cadeia de fornecimento e torre de controlo semanal de execução.</p>
+              <p>Cadeia de valor de ponta a ponta e torre de controlo semanal.</p>
             </div>
             <div class="case-col">
               <span class="case-col__label">Resultado</span>
-              <p class="dim">Custos operacionais −18%, sem perda de capacidade produtiva, com a poupança reinvestida na modernização da linha com maior retorno.</p>
+              <p class="dim">Capacidade intacta e poupança reinvestida na linha de maior retorno.</p>
             </div>
           </div>
         </article>
 
       </div>
 
-      <figure class="testemunho" data-reveal>
-        <blockquote>"Foi a primeira vez que um consultor não nos entregou um relatório — entregou um resultado. A <span class="hl">disciplina do método</span> mudou a forma como este conselho decide."</blockquote>
+      <figure class="testemunho">
+        <blockquote>"Não nos entregou um relatório — entregou um <span class="hl">resultado</span>. Mudou a forma como este conselho decide."</blockquote>
         <figcaption>
           <span class="assinatura">Marta Figueiredo</span>
           <span class="cargo">Presidente do Conselho de Administração</span>
@@ -530,9 +2595,9 @@
 
     <!-- CTA final -->
     <section class="cta" id="contacto">
-      <span class="mono" data-reveal>Próximo passo</span>
-      <h2 class="cta__title" data-reveal>Vamos falar do<br /><span class="serif">seu próximo resultado</span></h2>
-      <div class="cta__actions" data-reveal>
+      <span class="mono">Próximo passo</span>
+      <h2 class="cta__title">Vamos falar do<br /><span class="serif">seu próximo resultado</span></h2>
+      <div class="cta__actions">
         <button class="btn btn--volt" data-magnetic data-drawer-open><span>Agendar conversa</span></button>
         <a class="btn btn--ghost" href="mailto:ola@seunome.pt" data-magnetic><span>ola@seunome.pt</span></a>
       </div>
@@ -545,38 +2610,30 @@
     <div class="footer__wordmark" aria-hidden="true">SEU <em>nome</em></div>
     <div class="footer__grid">
       <div class="footer__col">
-        <span class="mono">Consultoria Estratégica</span>
+        <span class="mono">Consultoria Estratégica · Luanda</span>
         <p class="footer__note">Diagnóstico preciso, método disciplinado e execução lado a lado para lideranças que decidem com consequência.</p>
       </div>
       <div class="footer__col">
         <span class="mono">Navegação</span>
         <ul>
-          <li><a href="index.html" data-transition>Início <span class="arrow">→</span></a></li>
-          <li><a href="sobre.html" data-transition>Sobre <span class="arrow">→</span></a></li>
-          <li><a href="servicos.html" data-transition>Serviços <span class="arrow">→</span></a></li>
-          <li><a href="cases.html" data-transition>Cases <span class="arrow">→</span></a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <span class="mono">Social</span>
-        <ul>
-          <li><a href="#" rel="noopener">LinkedIn <span class="arrow">→</span></a></li>
-          <li><a href="#" rel="noopener">Instagram <span class="arrow">→</span></a></li>
-          <li><a href="#" rel="noopener">YouTube <span class="arrow">→</span></a></li>
+          <li><a href="#inicio">Início <span class="arrow">→</span></a></li>
+          <li><a href="#sobre">Sobre <span class="arrow">→</span></a></li>
+          <li><a href="#servicos">Serviços <span class="arrow">→</span></a></li>
+          <li><a href="#cases">Cases <span class="arrow">→</span></a></li>
         </ul>
       </div>
       <div class="footer__col">
         <span class="mono">Contacto direto</span>
         <ul>
           <li><a href="mailto:ola@seunome.pt">ola@seunome.pt <span class="arrow">→</span></a></li>
-          <li><a href="tel:+351900000000">+351 900 000 000 <span class="arrow">→</span></a></li>
+          <li><a href="tel:+244900000000">+244 900 000 000 <span class="arrow">→</span></a></li>
           <li><a href="#contacto">Agendar conversa <span class="arrow">→</span></a></li>
         </ul>
       </div>
     </div>
     <div class="footer__bar">
       <span class="coords">© <span id="year">2025</span> Seu Nome — Consultoria Estratégica</span>
-      <span class="coords">Lisboa · 38.7223° N, 9.1393° W</span>
+      <span class="coords">Luanda, Angola · 8.8383° S, 13.2344° E · WAT (UTC+1)</span>
       <span class="coords">Feito com método</span>
     </div>
   </footer>
@@ -598,8 +2655,8 @@
         </a>
       </li>
       <li>
-        <a href="tel:+351900000000">
-          <span><span class="label">Telefone</span><span class="value">+351 900 000 000</span></span>
+        <a href="tel:+244900000000">
+          <span><span class="label">Telefone · Luanda</span><span class="value">+244 900 000 000</span></span>
           <span class="arrow">→</span>
         </a>
       </li>
@@ -610,13 +2667,13 @@
         </a>
       </li>
       <li>
-        <a href="servicos.html" data-transition>
+        <a href="#servicos">
           <span><span class="label">Antes de falar</span><span class="value">Ver frentes de trabalho</span></span>
           <span class="arrow">→</span>
         </a>
       </li>
     </ul>
-    <div class="drawer__foot mono"><i></i> Disponível para novos projetos</div>
+    <div class="drawer__foot mono"><i></i> Disponível para novos projetos · WAT (UTC+1)</div>
   </aside>
 
   <!-- Librarias -->
@@ -627,161 +2684,139 @@
   <script>
     'use strict';
 
-    gsap.registerPlugin(ScrollTrigger);
+    /* ----------------------------------------------------------
+       Preloader à prova de falhas — contador 000→100 em 1.2s
+       ---------------------------------------------------------- */
+    var preloader = document.getElementById('preloader');
+    var preloaderCount = document.getElementById('preloaderCount');
+    var preloaderBar = document.getElementById('preloaderBar');
+    var preloaderDone = false;
+    var hasSeen = false;
+    try {
+      hasSeen = sessionStorage.getItem('sn-preloader-seen') === '1';
+    } catch (e) {
+      hasSeen = false;
+    }
 
-    const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function finishPreloader() {
+      if (preloaderDone) return;
+      preloaderDone = true;
+      preloader.classList.add('is-done');
+      document.body.classList.remove('is-locked');
+      if (typeof lenis !== 'undefined' && lenis) lenis.start();
+      heroIntro();
+    }
+
+    function runPreloader() {
+      var duration = 1200;
+      var start = performance.now();
+      document.body.classList.add('is-locked');
+
+      function tick(now) {
+        if (preloaderDone) return;
+        var p = Math.min(1, (now - start) / duration);
+        var eased = 1 - Math.pow(1 - p, 2);
+        var v = Math.round(eased * 100);
+        preloaderCount.textContent = String(v).padStart(3, '0');
+        preloaderBar.style.transform = 'scaleX(' + eased + ')';
+        if (p < 1) {
+          requestAnimationFrame(tick);
+        } else {
+          try {
+            sessionStorage.setItem('sn-preloader-seen', '1');
+          } catch (e) {}
+          setTimeout(finishPreloader, 120);
+        }
+      }
+
+      requestAnimationFrame(tick);
+      setTimeout(finishPreloader, 2500);
+    }
+
+    window.addEventListener('error', finishPreloader);
 
     /* ----------------------------------------------------------
        Lenis — scroll suave sincronizado com ScrollTrigger
        ---------------------------------------------------------- */
-    const lenis = new Lenis({
-      lerp: 0.1,
-      smoothWheel: true,
-      wheelMultiplier: 1,
-      touchMultiplier: 1.4
-    });
+    var gsapReady = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
+    var lenis = null;
 
-    lenis.on('scroll', ScrollTrigger.update);
+    if (typeof window.Lenis !== 'undefined' && gsapReady) {
+      lenis = new Lenis({
+        lerp: 0.1,
+        smoothWheel: true,
+        wheelMultiplier: 1,
+        touchMultiplier: 1.4
+      });
 
-    gsap.ticker.add((time) => {
-      lenis.raf(time * 1000);
-    });
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.registerPlugin(ScrollTrigger);
 
-    gsap.ticker.lagSmoothing(0);
+      gsap.ticker.add(function (time) {
+        lenis.raf(time * 1000);
+      });
+      gsap.ticker.lagSmoothing(0);
+
+      if (preloaderDone) {
+        lenis.start();
+      } else {
+        lenis.stop();
+        document.body.classList.add('is-locked');
+      }
+    }
 
     /* ----------------------------------------------------------
-       Preloader — contador 000→100, cortina para cima
+       Entrada do hero (visível por defeito, animada com GSAP)
        ---------------------------------------------------------- */
-    const preloader = document.getElementById('preloader');
-    const preloaderCount = document.getElementById('preloaderCount');
-    const preloaderBar = document.getElementById('preloaderBar');
-    const SEEN_KEY = 'sn-preloader-seen';
-    const hasSeen = sessionStorage.getItem(SEEN_KEY) === '1';
-
-    function releaseScroll() {
-      document.body.classList.remove('is-locked');
-      lenis.start();
-    }
-
-    function runPreloader() {
-      const counter = { value: 0 };
-      const tl = gsap.timeline({
-        onComplete: () => {
-          preloader.classList.add('is-done');
-          releaseScroll();
-          heroIntro();
-          sessionStorage.setItem(SEEN_KEY, '1');
-        }
-      });
-
-      tl.to(counter, {
-        value: 100,
-        duration: 1.2,
-        ease: 'power2.inOut',
-        onUpdate: () => {
-          const v = Math.round(counter.value);
-          preloaderCount.textContent = String(v).padStart(3, '0');
-          preloaderBar.style.transform = 'scaleX(' + (v / 100) + ')';
-        }
+    function heroIntro() {
+      if (!gsapReady) return;
+      var spans = document.querySelectorAll('.hero__title .line > span');
+      gsap.fromTo(spans, { y: 110 }, {
+        y: 0,
+        duration: 1.1,
+        stagger: 0.12,
+        ease: 'power4.out',
+        delay: 0.2
       });
     }
 
-    if (hasSeen || REDUCED) {
+    if (hasSeen) {
       preloader.classList.add('is-done');
-      releaseScroll();
-      heroIntro();
+      finishPreloader();
     } else {
       runPreloader();
     }
 
     /* ----------------------------------------------------------
-       Entrada do hero
+       Header — relógio de Luanda (WAT)
        ---------------------------------------------------------- */
-    function heroIntro() {
-      gsap.to('.hero__title .line > span', {
-        y: 0,
-        duration: 1.1,
-        stagger: 0.12,
-        ease: 'power4.out',
-        delay: hasSeen || REDUCED ? 0 : 0.25
-      });
-    }
+    var headerCoords = document.getElementById('headerCoords');
 
-    /* ----------------------------------------------------------
-       Cortina de transição entre páginas
-       ---------------------------------------------------------- */
-    const pageTransition = document.getElementById('pageTransition');
-
-    function navigateWithCurtain(url) {
-      pageTransition.classList.add('is-active');
-      setTimeout(() => {
-        window.location.href = url;
-      }, 550);
-    }
-
-    document.querySelectorAll('a[data-transition]').forEach((link) => {
-      link.addEventListener('click', (event) => {
-        const href = link.getAttribute('href');
-        if (!href || href.startsWith('http') || href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('tel:')) {
-          return;
-        }
-        event.preventDefault();
-        if (menu.classList.contains('is-open')) {
-          closeMenu();
-          setTimeout(() => navigateWithCurtain(href), 350);
-        } else {
-          navigateWithCurtain(href);
-        }
-      });
-    });
-
-    window.addEventListener('pageshow', (event) => {
-      if (event.persisted) {
-        pageTransition.classList.remove('is-active');
+    function updateClock() {
+      try {
+        var t = new Intl.DateTimeFormat('pt-PT', {
+          hour: '2-digit',
+          minute: '2-digit',
+          timeZone: 'Africa/Luanda'
+        }).format(new Date());
+        headerCoords.textContent = 'Luanda · ' + t + ' WAT';
+      } catch (e) {
+        headerCoords.textContent = 'Luanda · WAT (UTC+1)';
       }
-    });
+    }
 
-    /* ----------------------------------------------------------
-       Header — estado sólido + coordenadas dinâmicas
-       ---------------------------------------------------------- */
-    const header = document.getElementById('header');
-    const headerCoords = document.getElementById('headerCoords');
-
-    ScrollTrigger.create({
-      start: 60,
-      onUpdate: (self) => {
-        header.classList.toggle('header-solid', self.scroll() > 60);
-      },
-      onEnter: () => header.classList.add('header-solid'),
-      onLeaveBack: () => header.classList.remove('header-solid')
-    });
-
-    let coordsFrame = null;
-    window.addEventListener('pointermove', (event) => {
-      if (coordsFrame) return;
-      coordsFrame = requestAnimationFrame(() => {
-        const nx = (event.clientX / window.innerWidth).toFixed(3);
-        const ny = (event.clientY / window.innerHeight).toFixed(3);
-        headerCoords.textContent = 'X ' + nx + ' · Y ' + ny;
-        coordsFrame = null;
-      });
-    });
+    updateClock();
+    setInterval(updateClock, 30000);
 
     /* ----------------------------------------------------------
        Menu full-screen com pré-visualização
        ---------------------------------------------------------- */
-    const menu = document.getElementById('menu');
-    const menuTrigger = document.getElementById('menuTrigger');
-    const menuTriggerLabel = document.getElementById('menuTriggerLabel');
-    const frameImg = document.querySelector('[data-frame-img]');
-    const frameTag = document.getElementById('frameTag');
-    const previewTags = {
-      'index.html': 'Início — Vista geral',
-      'sobre.html': 'Sobre — Perfil',
-      'servicos.html': 'Serviços — Frentes',
-      'cases.html': 'Cases — Resultados'
-    };
-    let menuOpen = false;
+    var menu = document.getElementById('menu');
+    var menuTrigger = document.getElementById('menuTrigger');
+    var menuTriggerLabel = document.getElementById('menuTriggerLabel');
+    var menuImg = document.getElementById('menuImg');
+    var frameTag = document.getElementById('frameTag');
+    var menuOpen = false;
 
     function openMenu() {
       menuOpen = true;
@@ -789,7 +2824,7 @@
       menu.setAttribute('aria-hidden', 'false');
       menuTrigger.setAttribute('aria-expanded', 'true');
       menuTriggerLabel.textContent = 'Fechar ×';
-      lenis.stop();
+      if (lenis) lenis.stop();
     }
 
     function closeMenu() {
@@ -798,28 +2833,28 @@
       menu.setAttribute('aria-hidden', 'true');
       menuTrigger.setAttribute('aria-expanded', 'false');
       menuTriggerLabel.textContent = 'Menu +';
-      if (!document.body.classList.contains('is-locked')) {
-        lenis.start();
-      }
+      if (lenis) lenis.start();
     }
 
-    menuTrigger.addEventListener('click', () => {
-      menuOpen ? closeMenu() : openMenu();
+    menuTrigger.addEventListener('click', function () {
+      if (menuOpen) {
+        closeMenu();
+      } else {
+        openMenu();
+      }
     });
 
-    document.querySelectorAll('.menu__link').forEach((link) => {
-      link.addEventListener('mouseenter', () => {
-        const tint = link.dataset.tint;
-        const href = link.getAttribute('href');
-        frameImg.className = tint;
-        requestAnimationFrame(() => {
-          frameImg.classList.add('is-active');
+    Array.prototype.forEach.call(document.querySelectorAll('.menu__link'), function (link) {
+      link.addEventListener('mouseenter', function () {
+        menuImg.className = link.getAttribute('data-tint');
+        requestAnimationFrame(function () {
+          menuImg.classList.add('is-active');
         });
-        frameTag.textContent = previewTags[href] || 'Consultoria Estratégica';
+        frameTag.textContent = link.getAttribute('data-tag');
       });
     });
 
-    window.addEventListener('keydown', (event) => {
+    window.addEventListener('keydown', function (event) {
       if (event.key !== 'Escape') return;
       if (menuOpen) closeMenu();
       if (drawer.classList.contains('is-open')) closeDrawer();
@@ -828,34 +2863,39 @@
     /* ----------------------------------------------------------
        Cursor customizado + elementos interativos
        ---------------------------------------------------------- */
-    const cursorDot = document.querySelector('.cursor-dot');
-    const cursorRing = document.querySelector('.cursor-ring');
+    var cursorDot = document.querySelector('.cursor-dot');
+    var cursorRing = document.querySelector('.cursor-ring');
+    var hoverCapable = window.matchMedia('(hover: hover)').matches;
+    var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    if (!REDUCED && window.matchMedia('(hover: hover)').matches) {
-      const dotX = gsap.quickTo(cursorDot, 'x', { duration: 0.12, ease: 'power3' });
-      const dotY = gsap.quickTo(cursorDot, 'y', { duration: 0.12, ease: 'power3' });
-      const ringX = gsap.quickTo(cursorRing, 'x', { duration: 0.45, ease: 'power3' });
-      const ringY = gsap.quickTo(cursorRing, 'y', { duration: 0.45, ease: 'power3' });
+    if (!reducedMotion && hoverCapable && gsapReady) {
+      var dotX = gsap.quickTo(cursorDot, 'x', { duration: 0.12, ease: 'power3' });
+      var dotY = gsap.quickTo(cursorDot, 'y', { duration: 0.12, ease: 'power3' });
+      var ringX = gsap.quickTo(cursorRing, 'x', { duration: 0.45, ease: 'power3' });
+      var ringY = gsap.quickTo(cursorRing, 'y', { duration: 0.45, ease: 'power3' });
 
-      window.addEventListener('pointermove', (event) => {
+      window.addEventListener('pointermove', function (event) {
         dotX(event.clientX);
         dotY(event.clientY);
         ringX(event.clientX);
         ringY(event.clientY);
       });
 
-      document.querySelectorAll('a, button, .spot-card, .sector, .h-panel').forEach((el) => {
-        el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
-        el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
+      Array.prototype.forEach.call(document.querySelectorAll('a, button, .spot-card, .sector, .h-panel'), function (el) {
+        el.addEventListener('mouseenter', function () {
+          document.body.classList.add('cursor-hover');
+        });
+        el.addEventListener('mouseleave', function () {
+          document.body.classList.remove('cursor-hover');
+        });
       });
 
-      const heroEl = document.querySelector('.hero');
-      const cursorRingLabel = document.querySelector('.cursor-ring');
-      heroEl.addEventListener('mouseenter', () => {
-        cursorRingLabel.dataset.cursorLabel = 'PLAY';
+      var heroEl = document.querySelector('.hero');
+      heroEl.addEventListener('mouseenter', function () {
+        cursorRing.setAttribute('data-cursor-label', 'PLAY');
         document.body.classList.add('cursor-media');
       });
-      heroEl.addEventListener('mouseleave', () => {
+      heroEl.addEventListener('mouseleave', function () {
         document.body.classList.remove('cursor-media');
       });
     }
@@ -863,38 +2903,28 @@
     /* ----------------------------------------------------------
        Botões magnéticos
        ---------------------------------------------------------- */
-    if (!REDUCED && window.matchMedia('(hover: hover)').matches) {
-      document.querySelectorAll('[data-magnetic]').forEach((el) => {
-        const strength = 0.32;
-        el.addEventListener('mousemove', (event) => {
-          const rect = el.getBoundingClientRect();
-          const relX = event.clientX - (rect.left + rect.width / 2);
-          const relY = event.clientY - (rect.top + rect.height / 2);
-          gsap.to(el, {
-            x: relX * strength,
-            y: relY * strength,
-            duration: 0.4,
-            ease: 'power3.out'
-          });
+    if (!reducedMotion && hoverCapable && gsapReady) {
+      Array.prototype.forEach.call(document.querySelectorAll('[data-magnetic]'), function (el) {
+        var strength = 0.32;
+        el.addEventListener('mousemove', function (event) {
+          var rect = el.getBoundingClientRect();
+          var relX = event.clientX - (rect.left + rect.width / 2);
+          var relY = event.clientY - (rect.top + rect.height / 2);
+          gsap.to(el, { x: relX * strength, y: relY * strength, duration: 0.4, ease: 'power3.out' });
         });
-        el.addEventListener('mouseleave', () => {
-          gsap.to(el, {
-            x: 0,
-            y: 0,
-            duration: 0.7,
-            ease: 'elastic.out(1, 0.4)'
-          });
+        el.addEventListener('mouseleave', function () {
+          gsap.to(el, { x: 0, y: 0, duration: 0.7, ease: 'elastic.out(1, 0.4)' });
         });
       });
     }
 
     /* ----------------------------------------------------------
-       Hero — controlo tátil de vídeo + parallax
+       Hero — controlo de vídeo + parallax
        ---------------------------------------------------------- */
-    const heroVideo = document.getElementById('heroVideo');
-    const videoToggle = document.getElementById('videoToggle');
+    var heroVideo = document.getElementById('heroVideo');
+    var videoToggle = document.getElementById('videoToggle');
 
-    videoToggle.addEventListener('click', () => {
+    videoToggle.addEventListener('click', function () {
       if (heroVideo.paused) {
         heroVideo.play();
         videoToggle.classList.remove('is-paused');
@@ -904,7 +2934,7 @@
       }
     });
 
-    if (!REDUCED) {
+    if (gsapReady && !reducedMotion) {
       gsap.to('.hero__video-wrap video', {
         scale: 1,
         ease: 'none',
@@ -932,65 +2962,72 @@
     /* ----------------------------------------------------------
        Manifesto — revelação palavra por palavra
        ---------------------------------------------------------- */
-    const manifestoText = document.getElementById('manifestoText');
-    const rawWords = manifestoText.textContent.trim().split(/\s+/);
-    const accentWords = new Set(['diagnóstico', 'método', 'execução']);
+    var manifestoText = document.getElementById('manifestoText');
+    var rawWords = manifestoText.textContent.trim().split(/\s+/);
+    var accentWords = { 'diagnóstico': true, 'método': true, 'execução': true };
 
     manifestoText.innerHTML = rawWords
-      .map((word) => {
-        const clean = word.replace(/[.,!?]/g, '').toLowerCase();
-        const isAccent = accentWords.has(clean);
-        const wordHtml = isAccent ? '<em class="serif">' + word + '</em>' : word;
+      .map(function (word) {
+        var clean = word.replace(/[.,!?]/g, '').toLowerCase();
+        var isAccent = accentWords[clean] === true;
+        var wordHtml = isAccent ? '<em class="serif">' + word + '</em>' : word;
         return '<span class="w">' + wordHtml + '</span>';
       })
       .join(' ');
 
-    gsap.to('.manifesto__text .w', {
-      opacity: 1,
-      stagger: 0.06,
-      ease: 'none',
-      scrollTrigger: {
-        trigger: '.manifesto',
-        start: 'top 72%',
-        end: 'bottom 60%',
-        scrub: true
-      }
-    });
-
-    /* ----------------------------------------------------------
-       Trajetória — galeria horizontal presa ao scroll
-       ---------------------------------------------------------- */
-    const hTrack = document.getElementById('hTrack');
-    const mm = gsap.matchMedia();
-
-    mm.add('(min-width: 768px)', () => {
-      if (REDUCED) return;
-
-      const getScrollLength = () => hTrack.scrollWidth - window.innerWidth + (window.innerWidth * 0.05);
-
-      const pinTween = gsap.to(hTrack, {
-        x: () => -getScrollLength(),
+    if (gsapReady && !reducedMotion) {
+      gsap.set('.manifesto__text .w', { opacity: 0.15 });
+      gsap.to('.manifesto__text .w', {
+        opacity: 1,
+        stagger: 0.06,
         ease: 'none',
         scrollTrigger: {
-          trigger: '.trajectory',
-          start: 'top top',
-          end: () => '+=' + getScrollLength(),
-          pin: true,
-          scrub: 1,
-          invalidateOnRefresh: true,
-          anticipatePin: 1
+          trigger: '.manifesto',
+          start: 'top 72%',
+          end: 'bottom 60%',
+          scrub: true
         }
       });
+    }
 
-      return () => pinTween.scrollTrigger && pinTween.scrollTrigger.kill();
-    });
+    /* ----------------------------------------------------------
+       Trajetória — pista horizontal presa ao scroll
+       ---------------------------------------------------------- */
+    if (gsapReady && !reducedMotion) {
+      var mm = gsap.matchMedia();
+      var hTrack = document.getElementById('hTrack');
+
+      mm.add('(min-width: 768px)', function () {
+        var getScrollLength = function () {
+          return hTrack.scrollWidth - window.innerWidth + (window.innerWidth * 0.05);
+        };
+
+        var pinTween = gsap.to(hTrack, {
+          x: function () { return -getScrollLength(); },
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '.trajectory',
+            start: 'top top',
+            end: function () { return '+=' + getScrollLength(); },
+            pin: true,
+            scrub: 1,
+            invalidateOnRefresh: true,
+            anticipatePin: 1
+          }
+        });
+
+        return function () {
+          if (pinTween.scrollTrigger) pinTween.scrollTrigger.kill();
+        };
+      });
+    }
 
     /* ----------------------------------------------------------
        Cartões spotlight — brilho que segue o cursor
        ---------------------------------------------------------- */
-    document.querySelectorAll('[data-spotlight]').forEach((card) => {
-      card.addEventListener('pointermove', (event) => {
-        const rect = card.getBoundingClientRect();
+    Array.prototype.forEach.call(document.querySelectorAll('[data-spotlight]'), function (card) {
+      card.addEventListener('pointermove', function (event) {
+        var rect = card.getBoundingClientRect();
         card.style.setProperty('--mx', (event.clientX - rect.left) + 'px');
         card.style.setProperty('--my', (event.clientY - rect.top) + 'px');
       });
@@ -999,7 +3036,7 @@
     /* ----------------------------------------------------------
        Método — linha de progresso preenchida pelo scroll
        ---------------------------------------------------------- */
-    if (!REDUCED) {
+    if (gsapReady && !reducedMotion) {
       gsap.to('#stepsFill', {
         scaleY: 1,
         ease: 'none',
@@ -1010,59 +3047,20 @@
           scrub: true
         }
       });
-
-      document.querySelectorAll('.step-card').forEach((card) => {
-        gsap.to(card, {
-          borderColor: 'rgba(15, 61, 62, 0.45)',
-          ease: 'none',
-          scrollTrigger: {
-            trigger: card,
-            start: 'top 55%',
-            end: 'top 30%',
-            scrub: true,
-            onLeaveBack: () => gsap.set(card, { borderColor: 'rgba(11, 11, 13, 0.09)' })
-          }
-        });
-      });
-    }
-
-    /* ----------------------------------------------------------
-       Revelação genérica em scroll
-       ---------------------------------------------------------- */
-    if (!REDUCED) {
-      ScrollTrigger.batch('[data-reveal]', {
-        start: 'top 86%',
-        once: true,
-        onEnter: (batch) => {
-          gsap.to(batch, {
-            opacity: 1,
-            y: 0,
-            duration: 0.9,
-            stagger: 0.08,
-            ease: 'power3.out',
-            overwrite: true
-          });
-        }
-      });
-    } else {
-      document.querySelectorAll('[data-reveal]').forEach((el) => {
-        el.style.opacity = '1';
-        el.style.transform = 'none';
-      });
     }
 
     /* ----------------------------------------------------------
        Quick drawer de contacto
        ---------------------------------------------------------- */
-    const drawer = document.getElementById('drawer');
-    const drawerBackdrop = document.getElementById('drawerBackdrop');
+    var drawer = document.getElementById('drawer');
+    var drawerBackdrop = document.getElementById('drawerBackdrop');
 
     function openDrawer() {
       drawer.classList.add('is-open');
       drawerBackdrop.classList.add('is-open');
       drawer.setAttribute('aria-hidden', 'false');
       if (menuOpen) closeMenu();
-      lenis.stop();
+      if (lenis) lenis.stop();
       document.getElementById('drawerClose').focus();
     }
 
@@ -1070,62 +3068,44 @@
       drawer.classList.remove('is-open');
       drawerBackdrop.classList.remove('is-open');
       drawer.setAttribute('aria-hidden', 'true');
-      lenis.start();
+      if (lenis) lenis.start();
     }
 
-    document.querySelectorAll('[data-drawer-open]').forEach((btn) => {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-drawer-open]'), function (btn) {
       btn.addEventListener('click', openDrawer);
     });
     document.getElementById('drawerClose').addEventListener('click', closeDrawer);
     drawerBackdrop.addEventListener('click', closeDrawer);
 
     /* ----------------------------------------------------------
-       Âncoras internas com Lenis
+       Âncoras internas com scroll suave
        ---------------------------------------------------------- */
-    document.querySelectorAll('a[href^="#"]:not([data-transition])').forEach((link) => {
-      link.addEventListener('click', (event) => {
-        const id = link.getAttribute('href');
+    Array.prototype.forEach.call(document.querySelectorAll('a[href^="#"]'), function (link) {
+      link.addEventListener('click', function (event) {
+        var id = link.getAttribute('href');
         if (id === '#' || id.length < 2) return;
-        const target = document.querySelector(id);
+        var target = document.querySelector(id);
         if (!target) return;
         event.preventDefault();
         if (menuOpen) closeMenu();
-        lenis.scrollTo(target, { offset: 0, duration: 1.4 });
+        if (lenis) {
+          lenis.scrollTo(target, { offset: 0, duration: 1.4 });
+        } else {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
       });
     });
 
     /* ----------------------------------------------------------
-       Ano dinâmico + refresh do ScrollTrigger
+       Ano dinâmico + refresh final
        ---------------------------------------------------------- */
     document.getElementById('year').textContent = String(new Date().getFullYear());
 
-    window.addEventListener('load', () => {
-      ScrollTrigger.refresh();
+    window.addEventListener('load', function () {
+      if (gsapReady) ScrollTrigger.refresh();
     });
 
     window.__snReady = true;
-  </script>
-
-  <!-- Rede de segurança: se alguma CDN falhar, o conteúdo nunca fica preso -->
-  <script>
-    'use strict';
-
-    window.addEventListener('load', () => {
-      setTimeout(() => {
-        if (window.__snReady) return;
-        document.body.classList.remove('is-locked');
-        const preloader = document.getElementById('preloader');
-        if (preloader) preloader.classList.add('is-done');
-        document.querySelectorAll('[data-reveal]').forEach((el) => {
-          el.style.opacity = '1';
-          el.style.transform = 'none';
-        });
-        const heroSpans = document.querySelectorAll('.hero__title .line > span');
-        heroSpans.forEach((span) => {
-          span.style.transform = 'translateY(0)';
-        });
-      }, 4000);
-    });
   </script>
 </body>
 </html>
